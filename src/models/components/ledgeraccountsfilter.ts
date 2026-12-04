@@ -29,6 +29,38 @@ export const Classification = {
 export type Classification = OpenEnum<typeof Classification>;
 
 /**
+ * Filter by account type. Supported only on a subset of connectors (e.g. QuickBooks, Intuit Enterprise Suite); connectors that do not support it reject `filter[type]` with a `400 UnsupportedFiltersError`. Returns only accounts whose `type` equals the value, so a type the connector never returns yields an empty list.
+ */
+export const LedgerAccountsFilterType = {
+  AccountsPayable: "accounts_payable",
+  AccountsReceivable: "accounts_receivable",
+  Balancesheet: "balancesheet",
+  Bank: "bank",
+  CostsOfSales: "costs_of_sales",
+  CreditCard: "credit_card",
+  CurrentAsset: "current_asset",
+  CurrentLiability: "current_liability",
+  Equity: "equity",
+  Expense: "expense",
+  FixedAsset: "fixed_asset",
+  NonCurrentAsset: "non_current_asset",
+  NonCurrentLiability: "non_current_liability",
+  OtherAsset: "other_asset",
+  OtherExpense: "other_expense",
+  OtherIncome: "other_income",
+  OtherLiability: "other_liability",
+  Revenue: "revenue",
+  Sales: "sales",
+  Other: "other",
+} as const;
+/**
+ * Filter by account type. Supported only on a subset of connectors (e.g. QuickBooks, Intuit Enterprise Suite); connectors that do not support it reject `filter[type]` with a `400 UnsupportedFiltersError`. Returns only accounts whose `type` equals the value, so a type the connector never returns yields an empty list.
+ */
+export type LedgerAccountsFilterType = OpenEnum<
+  typeof LedgerAccountsFilterType
+>;
+
+/**
  * Filter by account status. Supported only on a subset of connectors (e.g. NetSuite); connectors that do not support it reject `filter[status]` with a `400 UnsupportedFiltersError` — read the account's `status` field in the response and filter client-side instead. See the error's `supported_filters` or the connector's supported filters.
  */
 export const LedgerAccountsFilterStatus = {
@@ -53,6 +85,10 @@ export type LedgerAccountsFilter = {
    */
   classification?: Classification | undefined;
   /**
+   * Filter by account type. Supported only on a subset of connectors (e.g. QuickBooks, Intuit Enterprise Suite); connectors that do not support it reject `filter[type]` with a `400 UnsupportedFiltersError`. Returns only accounts whose `type` equals the value, so a type the connector never returns yields an empty list.
+   */
+  type?: LedgerAccountsFilterType | undefined;
+  /**
    * Filter by account status. Supported only on a subset of connectors (e.g. NetSuite); connectors that do not support it reject `filter[status]` with a `400 UnsupportedFiltersError` — read the account's `status` field in the response and filter client-side instead. See the error's `supported_filters` or the connector's supported filters.
    */
   status?: LedgerAccountsFilterStatus | undefined;
@@ -70,6 +106,15 @@ export const Classification$outboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() => openEnums.outboundSchema(Classification));
 
 /** @internal */
+export const LedgerAccountsFilterType$outboundSchema: z.ZodType<
+  string,
+  z.ZodTypeDef,
+  LedgerAccountsFilterType
+> = /* @__PURE__ */ lazySchema$(() =>
+  openEnums.outboundSchema(LedgerAccountsFilterType)
+);
+
+/** @internal */
 export const LedgerAccountsFilterStatus$outboundSchema: z.ZodType<
   string,
   z.ZodTypeDef,
@@ -83,6 +128,7 @@ export type LedgerAccountsFilter$Outbound = {
   name?: string | undefined;
   updated_since?: string | undefined;
   classification?: string | undefined;
+  type?: string | undefined;
   status?: string | undefined;
   subsidiary_id?: string | undefined;
 };
@@ -97,6 +143,7 @@ export const LedgerAccountsFilter$outboundSchema: z.ZodType<
     name: z.string().optional(),
     updatedSince: z.date().transform(v => v.toISOString()).optional(),
     classification: Classification$outboundSchema.optional(),
+    type: LedgerAccountsFilterType$outboundSchema.optional(),
     status: LedgerAccountsFilterStatus$outboundSchema.optional(),
     subsidiaryId: z.string().optional(),
   }).transform((v) => {

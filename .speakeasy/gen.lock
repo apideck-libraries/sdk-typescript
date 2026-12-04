@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 7bffa198-5d29-4efa-9942-d549cc832085
 management:
-  docChecksum: b16e4423a6c8010132a0e6690128b9b3
-  docVersion: 10.97.0
-  speakeasyVersion: 1.813.0
-  generationVersion: 2.969.4
-  releaseVersion: 0.65.0
-  configChecksum: 18b77b2aa58636062c725a9048ff0192
+  docChecksum: f5348fe6cabea7bc53d9762a4a367d18
+  docVersion: 10.103.1
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.66.0
+  configChecksum: c55e8138c72a499274d30f513cd898c5
   repoURL: https://github.com/apideck-libraries/sdk-typescript.git
   installationURL: https://github.com/apideck-libraries/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: fe061337-d48d-4298-8ee1-8267e939dbb5
-  pristine_commit_hash: 16b2224d58c02f3b78556e3fcc6b0995821c9bf1
-  pristine_tree_hash: 8c7d9ef9f2dd7b79111285ea65da22eae0b7538e
+  generation_id: 207fafd4-a8a0-4593-a0f0-6956db8b187e
+  pristine_commit_hash: 7891ae0978c93b4bb4173285d414588ab2534a01
+  pristine_tree_hash: 32882a100ea727d0126bf7be0d6f2879af26f90d
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -995,12 +995,12 @@ trackedFiles:
     pristine_git_object: 05b8affdd3130fb525d65c19db1d39a4ef486a47
   docs/models/components/connectorsetting.md:
     id: 1f6fee6b6e62
-    last_write_checksum: sha1:c73d7683d3d555206852d56d6b4f481508ab2465
-    pristine_git_object: 6d40c1f2170c752c782793d8a23fa5a1d30e19f0
+    last_write_checksum: sha1:ea7a56558e47d442ccd60de06f050d2580dcc2ec
+    pristine_git_object: 4dfb746555f6d49d3cda8f84f72715041c8efd43
   docs/models/components/connectorsettingtype.md:
     id: 7d80f7e253ce
-    last_write_checksum: sha1:5ab14c213e8825aef5341726e792b3e862453465
-    pristine_git_object: 3438be8171b0afa9ac733c45b7b0251776d703e5
+    last_write_checksum: sha1:cef17dfdd6762f96aea3fb685ce885911c7331f6
+    pristine_git_object: 933d8033557b1c137c7dc8a31b184a6513f1c03d
   docs/models/components/connectorsfilter.md:
     id: 40da20775fde
     last_write_checksum: sha1:d64f50db969d43cd0b4666a7572564acafa5a1a7
@@ -3331,12 +3331,16 @@ trackedFiles:
     pristine_git_object: 8b7e3e92a1973eb6a24754c7facd2d315011786e
   docs/models/components/ledgeraccountsfilter.md:
     id: 7635e5c3f5a0
-    last_write_checksum: sha1:8cdf7dfe480e41075f3a15db9c9b17aa7bf1d2ef
-    pristine_git_object: d88c1dc88a606120110eae8ebe0a08afc1c34e0a
+    last_write_checksum: sha1:ebb7a9b8508e2959084385f637365c8025fc5b42
+    pristine_git_object: 43e98a262051ed449a58c79b6e4ca4321851c628
   docs/models/components/ledgeraccountsfilterstatus.md:
     id: 315b610a4ad8
     last_write_checksum: sha1:be865853704346527b28e04682fd19c2cb711a78
     pristine_git_object: f8839acfcd3dc652483683ab9cc880c188c460db
+  docs/models/components/ledgeraccountsfiltertype.md:
+    id: 6d0525de123f
+    last_write_checksum: sha1:2c3f4a49064c4f12cdfd75ad551e66d20280819b
+    pristine_git_object: 4f0c25351a17e5ed206fe5ff6cbf6396b52c47de
   docs/models/components/ledgeraccountssort.md:
     id: ea7491279bca
     last_write_checksum: sha1:fb8e83f8244eb21b191e371c495868b312c1eeac
@@ -4787,8 +4791,8 @@ trackedFiles:
     pristine_git_object: 435b265caae17123756c30600bc9fa3ee8a3eca8
   docs/models/components/webhookeventtype.md:
     id: b979b3765280
-    last_write_checksum: sha1:0f227d370f349c7974c1abd0a00c9a89fa0de44e
-    pristine_git_object: 41e7366d5bda527978e0761db3fcbe895306a292
+    last_write_checksum: sha1:c186f6cdf1b958b0fda4a6f9dec105dae93043d7
+    pristine_git_object: aa340684e1c25c92e5a0539dea7d5c0f4123bee4
   docs/models/components/webhooksubscription.md:
     id: c88220e1de92
     last_write_checksum: sha1:076830406a24c7275b0821a3df6d4ad0a7bfb433
@@ -9971,8 +9975,8 @@ trackedFiles:
     pristine_git_object: 95fc93569b0cafb06ebc8bb35ae6bcccd6d6b4a9
   docs/sdks/validateconnection/README.md:
     id: 8755afabedd1
-    last_write_checksum: sha1:ad1c18150106eccdd69043e33a02026a4f7baf90
-    pristine_git_object: 973ee917229c0a418a430d494097c6450bfc20a4
+    last_write_checksum: sha1:58c37c5a11e641e1781054c5107e912acdb416ee
+    pristine_git_object: a301f55c0b08df0b3cacd338e3b87de6ff3549a8
   docs/sdks/webhooks/README.md:
     id: e21b32d786a4
     last_write_checksum: sha1:eeeff21c38d148c32751ed16c319955543c5f332
@@ -10003,12 +10007,12 @@ trackedFiles:
     pristine_git_object: 3437dbb549ac891d15af546c72c9d3e8bf45dcde
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:a48a00a1c8bb0b365a3f416234eba714af15d0c7
-    pristine_git_object: c4d0047fe5853a2f851edb90bb330b54cdce149f
+    last_write_checksum: sha1:a42effb11bed352abb3421def9da4e399a62ccc0
+    pristine_git_object: acdf1d6b60daf2135f46515374d2f8e7ac9a9b68
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:8ae1b5bf96024c1e2688fe8248f3a0a619d8fb07
-    pristine_git_object: 7b044de1345d785e6d44ed12b123152640803c3f
+    last_write_checksum: sha1:026dacfae81156ae19dca230befe4adca818c129
+    pristine_git_object: 6c4c96b91e1866ae7ef8133ddc2732eac1aa2c12
   src/__tests__/activities.test.ts:
     id: 65fa859b8f59
     last_write_checksum: sha1:04e5b12f71d6a6aa39dfa26efc143e269e7ef469
@@ -12123,8 +12127,8 @@ trackedFiles:
     pristine_git_object: 9897efdc017a1b975b5a2d589831b5d6acb589c4
   src/__tests__/mockserver/internal/sdk/models/components/connectorsetting.go:
     id: 936512cdec9c
-    last_write_checksum: sha1:7dc96569bfb1acf6a31cea67a7ae143bc382b650
-    pristine_git_object: 868c8f7b18e473e582c51d06d377eb89f6ee1012
+    last_write_checksum: sha1:8cbe5f48922fe5e42aaa05b9826f56f18b1898ef
+    pristine_git_object: 8e9d769ae0ae607193ed93523b99a43486b64790
   src/__tests__/mockserver/internal/sdk/models/components/connectorsfilter.go:
     id: f44b18c0a697
     last_write_checksum: sha1:7e01e736318fd286ae56fd64170d95e7d873b5a9
@@ -13819,8 +13823,8 @@ trackedFiles:
     pristine_git_object: f9890f9f628bb9056405ec4d96c57fd7c8cf084a
   src/__tests__/mockserver/internal/sdk/models/components/ledgeraccountsfilter.go:
     id: 69a7dfc1565c
-    last_write_checksum: sha1:581f28485754fd1d85e765aec8a7f4fc6130f0d7
-    pristine_git_object: 95782a28df3d7044c5bdba6455ed1fa67820a7a9
+    last_write_checksum: sha1:5dbc0400b503c5770c25359d7c8e164e5f0707c2
+    pristine_git_object: b84be9e32248f4dcea52e34c2c724ccf9dfba095
   src/__tests__/mockserver/internal/sdk/models/components/ledgeraccountssort.go:
     id: 33cd3dc9dde9
     last_write_checksum: sha1:7bfc06c99666851ca6b4a80b8f7a9a59d87bb20d
@@ -14699,8 +14703,8 @@ trackedFiles:
     pristine_git_object: d94326e35ebe7c622cbec8d7c2755c52cf70c74b
   src/__tests__/mockserver/internal/sdk/models/components/webhookeventtype.go:
     id: 0fe44aa86051
-    last_write_checksum: sha1:7e3c56843162fb121e4a424a729674708b549423
-    pristine_git_object: be0287f44edc8c19ebb89bb6ac12767c835d7077
+    last_write_checksum: sha1:a7535ad61bd2d280f7df5a56d40ee55f59742b29
+    pristine_git_object: 979e90b3bd374f7f4229ce08f06414cc43181478
   src/__tests__/mockserver/internal/sdk/models/components/webhooksubscription.go:
     id: 7d3283b99416
     last_write_checksum: sha1:bbbef08f93d23bc70fd984176200ee8531783218
@@ -17983,8 +17987,8 @@ trackedFiles:
     pristine_git_object: ee883520353e624b431efca8b8343a8963252661
   src/funcs/vaultValidateConnectionState.ts:
     id: 3adb9c216a59
-    last_write_checksum: sha1:5ad2320364752eb0b6e747bef6b4da75ad53115a
-    pristine_git_object: 77065b3b39d50f02a2d95c436df18a0d49f79ba7
+    last_write_checksum: sha1:b781dc1a30798fa6cb4db6d59362a75c13bdfe64
+    pristine_git_object: be910417a8dcf558a667d5bad8501d4c166d7b45
   src/funcs/webhookEventLogsList.ts:
     id: 46fe947e357f
     last_write_checksum: sha1:89026164a3e335cd442988b7cee24cfcc01addcd
@@ -18031,8 +18035,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:0ca1352e7d1ef083ad5e4d13ef8f3703203e1a95
-    pristine_git_object: e3b50433a3a1a4d7cc8561974e983c368e2508b2
+    last_write_checksum: sha1:7952ae506791aa689d8ec46c00180263259d8867
+    pristine_git_object: 770cd363d11bac03fe0ef404eeb32a21cf0ab1b3
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -18535,8 +18539,8 @@ trackedFiles:
     pristine_git_object: 9bf40f8cc3ab5aaae576ce75d65397ce5b646637
   src/models/components/connectorsetting.ts:
     id: a3d86e824e13
-    last_write_checksum: sha1:cd05764193d4d8020b418338d57e0c881396e647
-    pristine_git_object: 2344368e65fd8168ecf11b092e36c1ecbe370c59
+    last_write_checksum: sha1:f056b9f79aace7dc36efae68758959aae50ffc07
+    pristine_git_object: ec9249df4c75879f0e8f3dacbeec3d3499375faa
   src/models/components/connectorsfilter.ts:
     id: 59937a57dfd7
     last_write_checksum: sha1:8d2860994a5ff19894aa88697d5ad7ffed2616fa
@@ -20235,8 +20239,8 @@ trackedFiles:
     pristine_git_object: 6c060b75cca7ac2dfdf234f1b8a08d80826f8530
   src/models/components/ledgeraccountsfilter.ts:
     id: 9fbc362ec04c
-    last_write_checksum: sha1:57e1eb1794252baddc80790932169c430d3fe792
-    pristine_git_object: ea9e24d326d20ac240c11516e48d75822bcdadbc
+    last_write_checksum: sha1:5aa06e2bcaf343d7a13ed3cb1cad11cb62bf3c12
+    pristine_git_object: e980b9892de5621deb0f9a7c9aa075fac45689e3
   src/models/components/ledgeraccountssort.ts:
     id: e1a4edaf1972
     last_write_checksum: sha1:a2959e8dec4a7a487b693b19b173e978a32af08a
@@ -21095,8 +21099,8 @@ trackedFiles:
     pristine_git_object: 6db4c6d6b0eaa711a501d5b2d0cdd319795f3d30
   src/models/components/webhookeventtype.ts:
     id: 403cfdafa866
-    last_write_checksum: sha1:49b3dae6cb391ecc4979da67a54de49cf78535fb
-    pristine_git_object: c5d96ad60999e4f2d1343557898b67e4514388da
+    last_write_checksum: sha1:8b2fe610778b1afaa21de85334c96ae834300085
+    pristine_git_object: 48a0a37dda8254f1325475abd0d0c33f62dd885e
   src/models/components/webhooksubscription.ts:
     id: 058595b8ad39
     last_write_checksum: sha1:2ec755e0e48cea4ea6779dce28ab0b119450ce68
@@ -23603,12 +23607,12 @@ trackedFiles:
     pristine_git_object: 6a5bcfdcf282f0f0e0978d8d3824724910c19f8e
   src/sdk/validateconnection.lazy.ts:
     id: 40a06f65dc8a
-    last_write_checksum: sha1:c4126a1e9ba4f6835c429ad6b6c49c87676f9961
-    pristine_git_object: f2d1373a78a3b6b64abd250f93c39b27f47ff71f
+    last_write_checksum: sha1:2fe1887452abca800f999d8c88fba07437b0a515
+    pristine_git_object: da8a01140f7b27953ffc40ae3761e33e42009300
   src/sdk/validateconnection.ts:
     id: e8d51ef8e795
-    last_write_checksum: sha1:c14ec5d7c7bb1ed2923b626c89756c3c3753a0c8
-    pristine_git_object: 8aed829b5e9dcb079e015b0ef05050631cab5dd2
+    last_write_checksum: sha1:908d78fc1eb0e07390abdb8d936691e2b7af92c3
+    pristine_git_object: 8b189c6cf8654c0e9863f2b5f0bf166420a9bb3c
   src/sdk/vault.lazy.ts:
     id: 25d15a02d35d
     last_write_checksum: sha1:7028598bec2e2747515b81d348a822b5446caa73
@@ -42480,6 +42484,7 @@ generatedTests:
   ats.jobsAdd: "2026-03-11T13:14:11Z"
   ats.jobsUpdate: "2026-03-11T13:14:11Z"
   ats.jobsDelete: "2026-03-11T13:14:11Z"
+releaseNotes: "## Typescript SDK Changes:\n* `apideck.accounting.ledgerAccounts.list()`: \n  *  `request.filter` **Changed**\n* `apideck.connector.connectors.list()`:  `response.data[].settings[].type` **Changed**\n* `apideck.connector.connectors.get()`:  `response.data.settings[].type` **Changed**\n* `apideck.webhook.webhooks.list()`:  `response.data[].events[]` **Changed**\n* `apideck.webhook.webhooks.create()`: \n  *  `request.createWebhookRequest.events[]` **Changed**\n  *  `response.data.events[]` **Changed**\n* `apideck.webhook.webhooks.get()`:  `response.data.events[]` **Changed**\n* `apideck.webhook.webhooks.update()`: \n  *  `request.updateWebhookRequest.events[]` **Changed**\n  *  `response.data.events[]` **Changed**\n* `apideck.webhook.webhooks.delete()`:  `response.data.events[]` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - .npmignore

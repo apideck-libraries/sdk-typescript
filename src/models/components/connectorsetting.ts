@@ -11,6 +11,9 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
+/**
+ * The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+ */
 export const ConnectorSettingType = {
   Text: "text",
   Checkbox: "checkbox",
@@ -26,12 +29,20 @@ export const ConnectorSettingType = {
   Time: "time",
   Number: "number",
   Password: "password",
+  Copy: "copy",
+  Info: "info",
 } as const;
+/**
+ * The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+ */
 export type ConnectorSettingType = OpenEnum<typeof ConnectorSettingType>;
 
 export type ConnectorSetting = {
   id?: string | undefined;
   label?: string | undefined;
+  /**
+   * The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+   */
   type?: ConnectorSettingType | undefined;
   /**
    * Whether a value is required for the connection to work. Required settings are always shown in Vault and cannot be hidden by an application.
