@@ -1,5 +1,7 @@
 # ConnectorSettingType
 
+The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+
 ## Example Usage
 
 ```typescript
@@ -13,5 +15,5 @@ let value: ConnectorSettingType = "select";
 ## Values
 
 ```typescript
-"text" | "checkbox" | "tel" | "email" | "url" | "textarea" | "select" | "filtered-select" | "multi-select" | "datetime" | "date" | "time" | "number" | "password" | Unrecognized<string>
+"text" | "checkbox" | "tel" | "email" | "url" | "textarea" | "select" | "filtered-select" | "multi-select" | "datetime" | "date" | "time" | "number" | "password" | "copy" | "info" | Unrecognized<string>
 ```

@@ -153,6 +153,15 @@ const (
 	WebhookEventTypeAccountingRefundCreated              WebhookEventType = "accounting.refund.created"
 	WebhookEventTypeAccountingRefundUpdated              WebhookEventType = "accounting.refund.updated"
 	WebhookEventTypeAccountingRefundDeleted              WebhookEventType = "accounting.refund.deleted"
+	WebhookEventTypeAccountingJournalEntryCreated        WebhookEventType = "accounting.journal_entry.created"
+	WebhookEventTypeAccountingJournalEntryUpdated        WebhookEventType = "accounting.journal_entry.updated"
+	WebhookEventTypeAccountingJournalEntryDeleted        WebhookEventType = "accounting.journal_entry.deleted"
+	WebhookEventTypeAccountingEmployeeCreated            WebhookEventType = "accounting.employee.created"
+	WebhookEventTypeAccountingEmployeeUpdated            WebhookEventType = "accounting.employee.updated"
+	WebhookEventTypeAccountingEmployeeDeleted            WebhookEventType = "accounting.employee.deleted"
+	WebhookEventTypeAccountingSalesOrderCreated          WebhookEventType = "accounting.sales_order.created"
+	WebhookEventTypeAccountingSalesOrderUpdated          WebhookEventType = "accounting.sales_order.updated"
+	WebhookEventTypeAccountingSalesOrderDeleted          WebhookEventType = "accounting.sales_order.deleted"
 )
 
 func (e WebhookEventType) ToPointer() *WebhookEventType {

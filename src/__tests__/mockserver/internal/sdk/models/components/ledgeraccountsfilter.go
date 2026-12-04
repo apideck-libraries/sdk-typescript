@@ -27,6 +27,36 @@ func (e LedgerAccountsFilterClassification) ToPointer() *LedgerAccountsFilterCla
 	return &e
 }
 
+// LedgerAccountsFilterType - Filter by account type. Supported only on a subset of connectors (e.g. QuickBooks, Intuit Enterprise Suite); connectors that do not support it reject `filter[type]` with a `400 UnsupportedFiltersError`. Returns only accounts whose `type` equals the value, so a type the connector never returns yields an empty list.
+type LedgerAccountsFilterType string
+
+const (
+	LedgerAccountsFilterTypeAccountsPayable     LedgerAccountsFilterType = "accounts_payable"
+	LedgerAccountsFilterTypeAccountsReceivable  LedgerAccountsFilterType = "accounts_receivable"
+	LedgerAccountsFilterTypeBalancesheet        LedgerAccountsFilterType = "balancesheet"
+	LedgerAccountsFilterTypeBank                LedgerAccountsFilterType = "bank"
+	LedgerAccountsFilterTypeCostsOfSales        LedgerAccountsFilterType = "costs_of_sales"
+	LedgerAccountsFilterTypeCreditCard          LedgerAccountsFilterType = "credit_card"
+	LedgerAccountsFilterTypeCurrentAsset        LedgerAccountsFilterType = "current_asset"
+	LedgerAccountsFilterTypeCurrentLiability    LedgerAccountsFilterType = "current_liability"
+	LedgerAccountsFilterTypeEquity              LedgerAccountsFilterType = "equity"
+	LedgerAccountsFilterTypeExpense             LedgerAccountsFilterType = "expense"
+	LedgerAccountsFilterTypeFixedAsset          LedgerAccountsFilterType = "fixed_asset"
+	LedgerAccountsFilterTypeNonCurrentAsset     LedgerAccountsFilterType = "non_current_asset"
+	LedgerAccountsFilterTypeNonCurrentLiability LedgerAccountsFilterType = "non_current_liability"
+	LedgerAccountsFilterTypeOtherAsset          LedgerAccountsFilterType = "other_asset"
+	LedgerAccountsFilterTypeOtherExpense        LedgerAccountsFilterType = "other_expense"
+	LedgerAccountsFilterTypeOtherIncome         LedgerAccountsFilterType = "other_income"
+	LedgerAccountsFilterTypeOtherLiability      LedgerAccountsFilterType = "other_liability"
+	LedgerAccountsFilterTypeRevenue             LedgerAccountsFilterType = "revenue"
+	LedgerAccountsFilterTypeSales               LedgerAccountsFilterType = "sales"
+	LedgerAccountsFilterTypeOther               LedgerAccountsFilterType = "other"
+)
+
+func (e LedgerAccountsFilterType) ToPointer() *LedgerAccountsFilterType {
+	return &e
+}
+
 // LedgerAccountsFilterStatus - Filter by account status. Supported only on a subset of connectors (e.g. NetSuite); connectors that do not support it reject `filter[status]` with a `400 UnsupportedFiltersError` — read the account's `status` field in the response and filter client-side instead. See the error's `supported_filters` or the connector's supported filters.
 type LedgerAccountsFilterStatus string
 
@@ -45,6 +75,8 @@ type LedgerAccountsFilter struct {
 	UpdatedSince *time.Time `queryParam:"name=updated_since"`
 	// Filter by account classification.
 	Classification *LedgerAccountsFilterClassification `queryParam:"name=classification"`
+	// Filter by account type. Supported only on a subset of connectors (e.g. QuickBooks, Intuit Enterprise Suite); connectors that do not support it reject `filter[type]` with a `400 UnsupportedFiltersError`. Returns only accounts whose `type` equals the value, so a type the connector never returns yields an empty list.
+	Type *LedgerAccountsFilterType `queryParam:"name=type"`
 	// Filter by account status. Supported only on a subset of connectors (e.g. NetSuite); connectors that do not support it reject `filter[status]` with a `400 UnsupportedFiltersError` — read the account's `status` field in the response and filter client-side instead. See the error's `supported_filters` or the connector's supported filters.
 	Status *LedgerAccountsFilterStatus `queryParam:"name=status"`
 	// Filter by the subsidiary (legal entity) the record belongs to. Only honored on connectors that support multi-entity scoping (e.g. NetSuite OneWorld); ignored elsewhere.
@@ -81,6 +113,13 @@ func (o *LedgerAccountsFilter) GetClassification() *LedgerAccountsFilterClassifi
 		return nil
 	}
 	return o.Classification
+}
+
+func (o *LedgerAccountsFilter) GetType() *LedgerAccountsFilterType {
+	if o == nil {
+		return nil
+	}
+	return o.Type
 }
 
 func (o *LedgerAccountsFilter) GetStatus() *LedgerAccountsFilterStatus {
