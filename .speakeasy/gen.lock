@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 7bffa198-5d29-4efa-9942-d549cc832085
 management:
-  docChecksum: f5348fe6cabea7bc53d9762a4a367d18
-  docVersion: 10.103.1
+  docChecksum: 08362423656aaff670be00449ccf9a02
+  docVersion: 10.104.0
   speakeasyVersion: 1.813.4
   generationVersion: 2.969.7
-  releaseVersion: 0.66.0
-  configChecksum: c55e8138c72a499274d30f513cd898c5
+  releaseVersion: 0.67.0
+  configChecksum: 7e400512dedcf19ab7dd3a5e1d06e6c2
   repoURL: https://github.com/apideck-libraries/sdk-typescript.git
   installationURL: https://github.com/apideck-libraries/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 207fafd4-a8a0-4593-a0f0-6956db8b187e
-  pristine_commit_hash: 7891ae0978c93b4bb4173285d414588ab2534a01
-  pristine_tree_hash: 32882a100ea727d0126bf7be0d6f2879af26f90d
+  generation_id: f5ceb4e1-2090-414a-833a-1ba0a6fb9109
+  pristine_commit_hash: 1f981262403e5957a48fb1acb476d72167b688c5
+  pristine_tree_hash: 0b4f8ca418eb2ad6078c51b3045d20d3cca9dbdd
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -10007,12 +10007,12 @@ trackedFiles:
     pristine_git_object: 3437dbb549ac891d15af546c72c9d3e8bf45dcde
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:a42effb11bed352abb3421def9da4e399a62ccc0
-    pristine_git_object: acdf1d6b60daf2135f46515374d2f8e7ac9a9b68
+    last_write_checksum: sha1:6e52379721b7d4aae9439404706bfef3aa4737cc
+    pristine_git_object: 1cba72b4f41b78e3ee3a99a78c2ac8279156cd94
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:026dacfae81156ae19dca230befe4adca818c129
-    pristine_git_object: 6c4c96b91e1866ae7ef8133ddc2732eac1aa2c12
+    last_write_checksum: sha1:64c214d60c787d756fbb63a8e5309aa6d3f0df5c
+    pristine_git_object: 28408410fc6b5a05e1bc4471a5375ab2daa47fa1
   src/__tests__/activities.test.ts:
     id: 65fa859b8f59
     last_write_checksum: sha1:04e5b12f71d6a6aa39dfa26efc143e269e7ef469
@@ -18035,8 +18035,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:7952ae506791aa689d8ec46c00180263259d8867
-    pristine_git_object: 770cd363d11bac03fe0ef404eeb32a21cf0ab1b3
+    last_write_checksum: sha1:28ff1d11fc373e9b604334861b21ec4804467a35
+    pristine_git_object: f23e8803272106f239afaaa19d5d7cd67e508cf9
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -42484,7 +42484,6 @@ generatedTests:
   ats.jobsAdd: "2026-03-11T13:14:11Z"
   ats.jobsUpdate: "2026-03-11T13:14:11Z"
   ats.jobsDelete: "2026-03-11T13:14:11Z"
-releaseNotes: "## Typescript SDK Changes:\n* `apideck.accounting.ledgerAccounts.list()`: \n  *  `request.filter` **Changed**\n* `apideck.connector.connectors.list()`:  `response.data[].settings[].type` **Changed**\n* `apideck.connector.connectors.get()`:  `response.data.settings[].type` **Changed**\n* `apideck.webhook.webhooks.list()`:  `response.data[].events[]` **Changed**\n* `apideck.webhook.webhooks.create()`: \n  *  `request.createWebhookRequest.events[]` **Changed**\n  *  `response.data.events[]` **Changed**\n* `apideck.webhook.webhooks.get()`:  `response.data.events[]` **Changed**\n* `apideck.webhook.webhooks.update()`: \n  *  `request.updateWebhookRequest.events[]` **Changed**\n  *  `response.data.events[]` **Changed**\n* `apideck.webhook.webhooks.delete()`:  `response.data.events[]` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - .npmignore
