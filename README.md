@@ -1621,6 +1621,18 @@ const apideck = new Apideck({
 });
 ```
 
+File upload operations use a separate server. In the US region, the upload server is `https://upload-us.apideck.com`. To upload files in the US region, set `serverURL` in the operation options:
+```typescript
+const result = await apideck.accounting.attachments.upload({
+  referenceType: "invoice",
+  referenceId: "123456",
+  serviceId: "salesforce",
+  requestBody: await openAsBlob("example.file"),
+}, {
+  serverURL: "https://upload-us.apideck.com",
+});
+```
+
 <!-- Start Custom HTTP Client [http-client] -->
 ## Custom HTTP Client
 
