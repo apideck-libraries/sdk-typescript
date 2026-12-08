@@ -1607,6 +1607,32 @@ run();
 ```
 <!-- End Server Selection [server] -->
 
+### Use the US region
+
+Apideck Unify is also available in the US region at `https://unify-us.apideck.com`. To send requests to the US region, set `serverURL` to this URL when you initialize the SDK client:
+```typescript
+import { Apideck } from "@apideck/unify";
+
+const apideck = new Apideck({
+  serverURL: "https://unify-us.apideck.com",
+  consumerId: "test-consumer",
+  appId: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX",
+  apiKey: process.env["APIDECK_API_KEY"] ?? "",
+});
+```
+
+File upload operations use a separate server. In the US region, the upload server is `https://upload-us.apideck.com`. To upload files in the US region, set `serverURL` in the operation options:
+```typescript
+const result = await apideck.accounting.attachments.upload({
+  referenceType: "invoice",
+  referenceId: "123456",
+  serviceId: "salesforce",
+  requestBody: await openAsBlob("example.file"),
+}, {
+  serverURL: "https://upload-us.apideck.com",
+});
+```
+
 <!-- Start Custom HTTP Client [http-client] -->
 ## Custom HTTP Client
 
