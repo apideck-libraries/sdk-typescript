@@ -92,11 +92,11 @@ type TrialBalance struct {
 	// The date income and expense balances accumulate from: the start of the fiscal year containing `end_date`, unless the connector notes say otherwise. Null when the connector does not report it.
 	StartDate optionalnullable.OptionalNullable[string] `json:"start_date,omitempty"`
 	// The date the balances are reported as of. Connectors that only report per period round the requested date up to the end of its period; this field returns the date actually used.
-	EndDate string `json:"end_date"`
+	EndDate *string `json:"end_date,omitempty"`
 	// Indicates the associated currency for an amount of money. Values correspond to [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217).
 	Currency optionalnullable.OptionalNullable[Currency] `json:"currency,omitempty"`
 	// One line per ledger account with a non-zero balance, plus any line the connector adds to make the report complete (see `line_type`).
-	Accounts []Account `json:"accounts"`
+	Accounts []Account `json:"accounts,omitempty"`
 	// The sum of the debit column.
 	TotalDebit optionalnullable.OptionalNullable[float64] `json:"total_debit,omitempty"`
 	// The sum of the credit column. Equals total_debit, up to rounding of the individual lines: connectors return a 502 rather than a report whose debits and credits differ by half a cent or more.
@@ -119,9 +119,9 @@ func (o *TrialBalance) GetStartDate() optionalnullable.OptionalNullable[string] 
 	return o.StartDate
 }
 
-func (o *TrialBalance) GetEndDate() string {
+func (o *TrialBalance) GetEndDate() *string {
 	if o == nil {
-		return ""
+		return nil
 	}
 	return o.EndDate
 }
@@ -135,7 +135,7 @@ func (o *TrialBalance) GetCurrency() optionalnullable.OptionalNullable[Currency]
 
 func (o *TrialBalance) GetAccounts() []Account {
 	if o == nil {
-		return []Account{}
+		return nil
 	}
 	return o.Accounts
 }

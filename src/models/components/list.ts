@@ -45,7 +45,7 @@ export type List = {
   /**
    * The name of the List.
    */
-  name: string;
+  name?: string | undefined;
   /**
    * The description of the List.
    */
@@ -133,7 +133,7 @@ export const List$inboundSchema: z.ZodType<List, z.ZodTypeDef, unknown> =
   /* @__PURE__ */ lazySchema$(() =>
     z.object({
       id: types.string(),
-      name: types.string(),
+      name: types.optional(types.string()),
       description: z.nullable(types.string()).optional(),
       type: z.nullable(ListType$inboundSchema).optional(),
       visibility: z.nullable(ListVisibility$inboundSchema).optional(),

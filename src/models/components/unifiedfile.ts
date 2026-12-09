@@ -34,7 +34,7 @@ export type UnifiedFile = {
   /**
    * The name of the file
    */
-  name: string | null;
+  name?: string | null | undefined;
   /**
    * Optional description of the file
    */
@@ -132,7 +132,7 @@ export const UnifiedFile$inboundSchema: z.ZodType<
   z.object({
     id: types.string(),
     downstream_id: z.nullable(types.string()).optional(),
-    name: types.nullable(types.string()),
+    name: z.nullable(types.string()).optional(),
     description: z.nullable(types.string()).optional(),
     type: types.nullable(FileType$inboundSchema),
     path: z.nullable(types.string()).optional(),

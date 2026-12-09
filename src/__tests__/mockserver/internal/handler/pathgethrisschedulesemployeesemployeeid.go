@@ -452,9 +452,9 @@ func testHrisEmployeeSchedulesAllHrisEmployeeSchedulesAll0(w http.ResponseWriter
 			Schedules: optionalnullable.From(types.Pointer([]components.Schedule{
 				components.Schedule{
 					ID:        "12345",
-					StartDate: "2022-04-08",
-					EndDate:   "2022-04-21",
-					WorkPattern: components.WorkPattern{
+					StartDate: types.String("2022-04-08"),
+					EndDate:   types.String("2022-04-21"),
+					WorkPattern: &components.WorkPattern{
 						OddWeeks: &components.OddWeeks{
 							HoursMonday:    types.Float64(8),
 							HoursTuesday:   types.Float64(8),

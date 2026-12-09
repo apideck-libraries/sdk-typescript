@@ -44,6 +44,7 @@ import { SalesReceipts } from "./salesreceipts.js";
 import { Subsidiaries } from "./subsidiaries.js";
 import { Suppliers } from "./suppliers.js";
 import { TaxRates } from "./taxrates.js";
+import { TimeEntries } from "./timeentries.js";
 import { TrackingCategories } from "./trackingcategories.js";
 import { TrialBalance } from "./trialbalance.js";
 
@@ -263,5 +264,10 @@ export class Accounting extends ClientSDK {
   private _expenseReports?: ExpenseReports;
   get expenseReports(): ExpenseReports {
     return (this._expenseReports ??= new ExpenseReports(this._options));
+  }
+
+  private _timeEntries?: TimeEntries;
+  get timeEntries(): TimeEntries {
+    return (this._timeEntries ??= new TimeEntries(this._options));
   }
 }

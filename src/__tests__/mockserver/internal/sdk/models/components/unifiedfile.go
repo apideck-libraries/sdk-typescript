@@ -27,7 +27,7 @@ type UnifiedFile struct {
 	// The third-party API ID of original entity
 	DownstreamID optionalnullable.OptionalNullable[string] `json:"downstream_id,omitempty"`
 	// The name of the file
-	Name *string `json:"name"`
+	Name optionalnullable.OptionalNullable[string] `json:"name,omitempty"`
 	// Optional description of the file
 	Description optionalnullable.OptionalNullable[string] `json:"description,omitempty"`
 	// The type of resource. Could be file, folder or url
@@ -68,7 +68,7 @@ func (u UnifiedFile) MarshalJSON() ([]byte, error) {
 }
 
 func (u *UnifiedFile) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &u, "", false, []string{"id", "name", "type"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &u, "", false, []string{"id", "type"}); err != nil {
 		return err
 	}
 	return nil
@@ -88,7 +88,7 @@ func (o *UnifiedFile) GetDownstreamID() optionalnullable.OptionalNullable[string
 	return o.DownstreamID
 }
 
-func (o *UnifiedFile) GetName() *string {
+func (o *UnifiedFile) GetName() optionalnullable.OptionalNullable[string] {
 	if o == nil {
 		return nil
 	}

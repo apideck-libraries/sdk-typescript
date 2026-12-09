@@ -50,7 +50,7 @@ export type GeneralLedgerTransaction = {
   /**
    * The originating transaction type that produced this posting in the general ledger. Discriminates whether the entry came from an invoice, a bill, a payment, a manual journal, etc. This is the key field that distinguishes general-ledger-transactions from journal-entries (which only covers manually-captured entries). May be `null` when the upstream connector did not return an origin discriminator (e.g. Xero's single-record endpoint strips `SourceType` for every record; certain historical records also omit it). To recover a populated value, query the list endpoint.
    */
-  sourceType: GeneralLedgerTransactionSourceType | null;
+  sourceType?: GeneralLedgerTransactionSourceType | null | undefined;
   /**
    * Identifier of the originating document in the vendor system. For example, when source_type is 'invoice', this is the id of the invoice that produced this posting. Use this id together with source_type to fetch the source document via its dedicated unified resource.
    */
@@ -82,7 +82,7 @@ export type GeneralLedgerTransaction = {
   /**
    * Lines of the transaction. Each line affects one ledger account with either a debit or a credit. The signed sum of net_amount across all lines must equal zero (double-entry invariant).
    */
-  lineItems: Array<GeneralLedgerTransactionLineItem>;
+  lineItems?: Array<GeneralLedgerTransactionLineItem> | undefined;
   customFields?: Array<CustomField> | undefined;
   /**
    * The user who last updated the object.
@@ -127,9 +127,8 @@ export const GeneralLedgerTransaction$inboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     id: types.optional(types.string()),
-    source_type: types.nullable(
-      GeneralLedgerTransactionSourceType$inboundSchema,
-    ),
+    source_type: z.nullable(GeneralLedgerTransactionSourceType$inboundSchema)
+      .optional(),
     source_id: z.nullable(types.string()).optional(),
     posted_at: types.optional(types.date()),
     reference: z.nullable(types.string()).optional(),
@@ -137,7 +136,9 @@ export const GeneralLedgerTransaction$inboundSchema: z.ZodType<
     currency: z.nullable(Currency$inboundSchema).optional(),
     currency_rate: z.nullable(types.number()).optional(),
     memo: z.nullable(types.string()).optional(),
-    line_items: z.array(GeneralLedgerTransactionLineItem$inboundSchema),
+    line_items: types.optional(
+      z.array(GeneralLedgerTransactionLineItem$inboundSchema),
+    ),
     custom_fields: types.optional(z.array(CustomField$inboundSchema)),
     updated_by: z.nullable(types.string()).optional(),
     created_by: z.nullable(types.string()).optional(),

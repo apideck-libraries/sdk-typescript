@@ -23,7 +23,7 @@ export type Folder = {
   /**
    * The name of the folder
    */
-  name: string;
+  name?: string | undefined;
   /**
    * Optional description of the folder
    */
@@ -44,7 +44,7 @@ export type Folder = {
   /**
    * The parent folders of the file, starting from the root
    */
-  parentFolders: Array<LinkedFolder>;
+  parentFolders?: Array<LinkedFolder> | undefined;
   /**
    * Whether the list of parent folder is complete. Some connectors only return the direct parent of a folder
    */
@@ -77,13 +77,13 @@ export const Folder$inboundSchema: z.ZodType<Folder, z.ZodTypeDef, unknown> =
     z.object({
       id: types.optional(types.string()),
       downstream_id: z.nullable(types.string()).optional(),
-      name: types.string(),
+      name: types.optional(types.string()),
       description: z.nullable(types.string()).optional(),
       path: z.nullable(types.string()).optional(),
       size: z.nullable(types.number()).optional(),
       downloadable: z.nullable(types.boolean()).optional(),
       owner: types.optional(Owner$inboundSchema),
-      parent_folders: z.array(LinkedFolder$inboundSchema),
+      parent_folders: types.optional(z.array(LinkedFolder$inboundSchema)),
       parent_folders_complete: types.optional(types.boolean()),
       custom_mappings: z.nullable(z.record(z.any())).optional(),
       updated_by: z.nullable(types.string()).optional(),

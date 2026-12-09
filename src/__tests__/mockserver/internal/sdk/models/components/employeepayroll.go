@@ -14,15 +14,15 @@ type EmployeePayroll struct {
 	// The unique identifier of the company.
 	CompanyID optionalnullable.OptionalNullable[string] `json:"company_id,omitempty"`
 	// Whether or not the payroll has been successfully processed. Note that processed payrolls cannot be updated.
-	Processed *bool `json:"processed"`
+	Processed optionalnullable.OptionalNullable[bool] `json:"processed,omitempty"`
 	// The date the payroll was processed.
 	ProcessedDate optionalnullable.OptionalNullable[string] `json:"processed_date,omitempty"`
 	// The date on which employees will be paid for the payroll.
-	CheckDate *string `json:"check_date"`
+	CheckDate optionalnullable.OptionalNullable[string] `json:"check_date,omitempty"`
 	// The start date, inclusive, of the pay period.
-	StartDate *string `json:"start_date"`
+	StartDate optionalnullable.OptionalNullable[string] `json:"start_date,omitempty"`
 	// The end date, inclusive, of the pay period.
-	EndDate *string `json:"end_date"`
+	EndDate optionalnullable.OptionalNullable[string] `json:"end_date,omitempty"`
 	// The overview of the payroll totals.
 	Totals *PayrollTotals `json:"totals,omitempty"`
 	// An array of compensations for the payroll.
@@ -50,7 +50,7 @@ func (o *EmployeePayroll) GetCompanyID() optionalnullable.OptionalNullable[strin
 	return o.CompanyID
 }
 
-func (o *EmployeePayroll) GetProcessed() *bool {
+func (o *EmployeePayroll) GetProcessed() optionalnullable.OptionalNullable[bool] {
 	if o == nil {
 		return nil
 	}
@@ -64,21 +64,21 @@ func (o *EmployeePayroll) GetProcessedDate() optionalnullable.OptionalNullable[s
 	return o.ProcessedDate
 }
 
-func (o *EmployeePayroll) GetCheckDate() *string {
+func (o *EmployeePayroll) GetCheckDate() optionalnullable.OptionalNullable[string] {
 	if o == nil {
 		return nil
 	}
 	return o.CheckDate
 }
 
-func (o *EmployeePayroll) GetStartDate() *string {
+func (o *EmployeePayroll) GetStartDate() optionalnullable.OptionalNullable[string] {
 	if o == nil {
 		return nil
 	}
 	return o.StartDate
 }
 
-func (o *EmployeePayroll) GetEndDate() *string {
+func (o *EmployeePayroll) GetEndDate() optionalnullable.OptionalNullable[string] {
 	if o == nil {
 		return nil
 	}

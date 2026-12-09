@@ -18,7 +18,17 @@ let value: GetTrialBalanceResponse = {
     startDate: "2025-01-01",
     endDate: "2025-12-31",
     currency: "USD",
-    accounts: [],
+    accounts: [
+      {
+        lineType: "account",
+        accountId: "123456",
+        code: "1100",
+        name: "Current assets",
+        debit: 1250.5,
+        credit: 0,
+        balance: 1250.5,
+      },
+    ],
     totalDebit: 98250,
     totalCredit: 98250,
   },

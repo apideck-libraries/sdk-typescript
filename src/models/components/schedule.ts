@@ -42,12 +42,12 @@ export type Schedule = {
   /**
    * The start date, inclusive, of the schedule period.
    */
-  startDate: string;
+  startDate?: string | undefined;
   /**
    * The end date, inclusive, of the schedule period.
    */
-  endDate: string;
-  workPattern: WorkPattern;
+  endDate?: string | undefined;
+  workPattern?: WorkPattern | undefined;
 };
 
 /** @internal */
@@ -159,9 +159,9 @@ export const Schedule$inboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     id: types.string(),
-    start_date: types.string(),
-    end_date: types.string(),
-    work_pattern: z.lazy(() => WorkPattern$inboundSchema),
+    start_date: types.optional(types.string()),
+    end_date: types.optional(types.string()),
+    work_pattern: types.optional(z.lazy(() => WorkPattern$inboundSchema)),
   }).transform((v) => {
     return remap$(v, {
       "start_date": "startDate",

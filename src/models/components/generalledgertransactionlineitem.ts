@@ -50,7 +50,7 @@ export type GeneralLedgerTransactionLineItem = {
   /**
    * Side of the entry. Redundant with the sign of net_amount but exposed as an explicit flag for filtering convenience.
    */
-  type: GeneralLedgerTransactionLineItemType | null;
+  type?: GeneralLedgerTransactionLineItemType | null | undefined;
   /**
    * Tax embedded in the line. In GL views this is typically 0 or null because tax has its own dedicated line against a tax payable/receivable account. Exposed for completeness and for tax-inclusive setups.
    */
@@ -60,7 +60,7 @@ export type GeneralLedgerTransactionLineItem = {
    * A list of linked tracking categories.
    */
   trackingCategories?: Array<LinkedTrackingCategory | null> | null | undefined;
-  ledgerAccount: LinkedLedgerAccount | null;
+  ledgerAccount?: LinkedLedgerAccount | null | undefined;
   /**
    * Line number of the resource
    */
@@ -86,13 +86,14 @@ export const GeneralLedgerTransactionLineItem$inboundSchema: z.ZodType<
     id: types.optional(types.string()),
     description: z.nullable(types.string()).optional(),
     net_amount: z.nullable(types.number()).optional(),
-    type: types.nullable(GeneralLedgerTransactionLineItemType$inboundSchema),
+    type: z.nullable(GeneralLedgerTransactionLineItemType$inboundSchema)
+      .optional(),
     tax_amount: z.nullable(types.number()).optional(),
     tax_rate: types.optional(LinkedTaxRate$inboundSchema),
     tracking_categories: z.nullable(
       z.array(types.nullable(LinkedTrackingCategory$inboundSchema)),
     ).optional(),
-    ledger_account: types.nullable(LinkedLedgerAccount$inboundSchema),
+    ledger_account: z.nullable(LinkedLedgerAccount$inboundSchema).optional(),
     line_number: z.nullable(types.number()).optional(),
   }).transform((v) => {
     return remap$(v, {

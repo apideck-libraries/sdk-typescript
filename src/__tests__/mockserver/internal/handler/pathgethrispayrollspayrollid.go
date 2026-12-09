@@ -56,11 +56,11 @@ func testHrisPayrollsOneHrisPayrollsOne0(w http.ResponseWriter, req *http.Reques
 		Data: components.Payroll{
 			ID:            types.String("12345"),
 			CompanyID:     optionalnullable.From(types.String("23456")),
-			Processed:     types.Bool(false),
+			Processed:     optionalnullable.From(types.Bool(false)),
 			ProcessedDate: optionalnullable.From(types.String("2022-04-08")),
-			CheckDate:     types.String("2022-04-08"),
-			StartDate:     types.String("2022-04-08"),
-			EndDate:       types.String("2022-04-21"),
+			CheckDate:     optionalnullable.From(types.String("2022-04-08")),
+			StartDate:     optionalnullable.From(types.String("2022-04-08")),
+			EndDate:       optionalnullable.From(types.String("2022-04-21")),
 			Totals: &components.PayrollTotals{
 				CompanyDebit:                 optionalnullable.From(types.Float64(27992.49)),
 				TaxDebit:                     optionalnullable.From(types.Float64(8655.32)),

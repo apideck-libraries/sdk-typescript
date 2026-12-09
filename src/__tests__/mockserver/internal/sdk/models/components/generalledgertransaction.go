@@ -31,7 +31,7 @@ type GeneralLedgerTransaction struct {
 	// A unique identifier for an object.
 	ID *string `json:"id,omitempty"`
 	// The originating transaction type that produced this posting in the general ledger. Discriminates whether the entry came from an invoice, a bill, a payment, a manual journal, etc. This is the key field that distinguishes general-ledger-transactions from journal-entries (which only covers manually-captured entries). May be `null` when the upstream connector did not return an origin discriminator (e.g. Xero's single-record endpoint strips `SourceType` for every record; certain historical records also omit it). To recover a populated value, query the list endpoint.
-	SourceType *GeneralLedgerTransactionSourceType `json:"source_type"`
+	SourceType optionalnullable.OptionalNullable[GeneralLedgerTransactionSourceType] `json:"source_type,omitempty"`
 	// Identifier of the originating document in the vendor system. For example, when source_type is 'invoice', this is the id of the invoice that produced this posting. Use this id together with source_type to fetch the source document via its dedicated unified resource.
 	SourceID optionalnullable.OptionalNullable[string] `json:"source_id,omitempty"`
 	// The date on which the transaction was posted to the general ledger. This is the accounting date — it is what determines the period the transaction belongs to and can be earlier than the creation date for backdated postings.
@@ -47,7 +47,7 @@ type GeneralLedgerTransaction struct {
 	// Free-text description at the header level. Typically populated when the transaction originates from a manual journal — for system-generated postings (invoice, payment, etc.) the source document carries the descriptive text.
 	Memo optionalnullable.OptionalNullable[string] `json:"memo,omitempty"`
 	// Lines of the transaction. Each line affects one ledger account with either a debit or a credit. The signed sum of net_amount across all lines must equal zero (double-entry invariant).
-	LineItems    []GeneralLedgerTransactionLineItem `json:"line_items"`
+	LineItems    []GeneralLedgerTransactionLineItem `json:"line_items,omitempty"`
 	CustomFields []CustomFieldUnion                 `json:"custom_fields,omitempty"`
 	// The user who last updated the object.
 	UpdatedBy optionalnullable.OptionalNullable[string] `json:"updated_by,omitempty"`
@@ -68,7 +68,7 @@ func (g GeneralLedgerTransaction) MarshalJSON() ([]byte, error) {
 }
 
 func (g *GeneralLedgerTransaction) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &g, "", false, []string{"source_type", "line_items"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &g, "", false, nil); err != nil {
 		return err
 	}
 	return nil
@@ -81,7 +81,7 @@ func (o *GeneralLedgerTransaction) GetID() *string {
 	return o.ID
 }
 
-func (o *GeneralLedgerTransaction) GetSourceType() *GeneralLedgerTransactionSourceType {
+func (o *GeneralLedgerTransaction) GetSourceType() optionalnullable.OptionalNullable[GeneralLedgerTransactionSourceType] {
 	if o == nil {
 		return nil
 	}
@@ -139,7 +139,7 @@ func (o *GeneralLedgerTransaction) GetMemo() optionalnullable.OptionalNullable[s
 
 func (o *GeneralLedgerTransaction) GetLineItems() []GeneralLedgerTransactionLineItem {
 	if o == nil {
-		return []GeneralLedgerTransactionLineItem{}
+		return nil
 	}
 	return o.LineItems
 }
