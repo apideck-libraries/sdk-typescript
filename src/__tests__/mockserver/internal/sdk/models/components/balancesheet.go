@@ -354,12 +354,12 @@ func (o *Report) GetUncategorizedItems() *BalanceSheetUncategorizedItemsAccount 
 }
 
 type BalanceSheet struct {
-	Reports []Report `json:"reports"`
+	Reports []Report `json:"reports,omitempty"`
 }
 
 func (o *BalanceSheet) GetReports() []Report {
 	if o == nil {
-		return []Report{}
+		return nil
 	}
 	return o.Reports
 }

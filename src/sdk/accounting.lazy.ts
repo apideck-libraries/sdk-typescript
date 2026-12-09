@@ -44,6 +44,7 @@ import { SalesReceipts } from "./salesreceipts.lazy.js";
 import { Subsidiaries } from "./subsidiaries.lazy.js";
 import { Suppliers } from "./suppliers.lazy.js";
 import { TaxRates } from "./taxrates.lazy.js";
+import { TimeEntries } from "./timeentries.lazy.js";
 import { TrackingCategories } from "./trackingcategories.lazy.js";
 import { TrialBalance } from "./trialbalance.lazy.js";
 
@@ -263,5 +264,10 @@ export class Accounting extends ClientSDK {
   private _expenseReports?: ExpenseReports;
   get expenseReports(): ExpenseReports {
     return (this._expenseReports ??= new ExpenseReports(this._options));
+  }
+
+  private _timeEntries?: TimeEntries;
+  get timeEntries(): TimeEntries {
+    return (this._timeEntries ??= new TimeEntries(this._options));
   }
 }

@@ -1,0 +1,25 @@
+# TimeEntriesFilter
+
+## Example Usage
+
+```typescript
+import { TimeEntriesFilter } from "@apideck/unify/models/components";
+
+let value: TimeEntriesFilter = {
+  updatedSince: new Date("2026-09-01T07:43:32.000Z"),
+  startDate: new Date("2026-09-01"),
+  endDate: new Date("2026-09-30"),
+  projectId: "123456",
+};
+```
+
+## Fields
+
+| Field                                                                                                                 | Type                                                                                                                  | Required                                                                                                              | Description                                                                                                           | Example                                                                                                               |
+| --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| `updatedSince`                                                                                                        | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)                         | :heavy_minus_sign:                                                                                                    | N/A                                                                                                                   | 2026-09-01T07:43:32.000Z                                                                                              |
+| `startDate`                                                                                                           | [Date](../../types/rfcdate.md)                                                                                        | :heavy_minus_sign:                                                                                                    | Return time entries dated on or after this date (inclusive).                                                          | 2026-09-01                                                                                                            |
+| `endDate`                                                                                                             | [Date](../../types/rfcdate.md)                                                                                        | :heavy_minus_sign:                                                                                                    | Return time entries dated on or before this date (inclusive).                                                         | 2026-09-30                                                                                                            |
+| `employeeId`                                                                                                          | *string*                                                                                                              | :heavy_minus_sign:                                                                                                    | Return only time logged by this employee. Connectors without support reject this filter with UnsupportedFiltersError. | 55                                                                                                                    |
+| `customerId`                                                                                                          | *string*                                                                                                              | :heavy_minus_sign:                                                                                                    | Return only time logged against this customer.                                                                        | 21                                                                                                                    |
+| `projectId`                                                                                                           | *string*                                                                                                              | :heavy_minus_sign:                                                                                                    | Return only time logged against this project.                                                                         | 123456                                                                                                                |

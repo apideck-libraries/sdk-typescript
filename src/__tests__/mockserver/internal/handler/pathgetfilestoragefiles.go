@@ -57,7 +57,7 @@ func testFileStorageFilesAllFileStorageFilesAll0(w http.ResponseWriter, req *htt
 			components.UnifiedFile{
 				ID:           "12345",
 				DownstreamID: optionalnullable.From(types.String("12345")),
-				Name:         types.String("sample.jpg"),
+				Name:         optionalnullable.From(types.String("sample.jpg")),
 				Description:  optionalnullable.From(types.String("A sample image")),
 				Type:         components.FileTypeFile.ToPointer(),
 				Path:         optionalnullable.From(types.String("/Documents/sample.jpg")),
@@ -91,7 +91,7 @@ func testFileStorageFilesAllFileStorageFilesAll0(w http.ResponseWriter, req *htt
 			components.UnifiedFile{
 				ID:           "12345",
 				DownstreamID: optionalnullable.From(types.String("12345")),
-				Name:         types.String("sample.jpg"),
+				Name:         optionalnullable.From(types.String("sample.jpg")),
 				Description:  optionalnullable.From(types.String("A sample image")),
 				Type:         components.FileTypeFile.ToPointer(),
 				Path:         optionalnullable.From(types.String("/Documents/sample.jpg")),
@@ -129,7 +129,7 @@ func testFileStorageFilesAllFileStorageFilesAll0(w http.ResponseWriter, req *htt
 			components.UnifiedFile{
 				ID:           "12345",
 				DownstreamID: optionalnullable.From(types.String("12345")),
-				Name:         types.String("sample.jpg"),
+				Name:         optionalnullable.From(types.String("sample.jpg")),
 				Description:  optionalnullable.From(types.String("A sample image")),
 				Type:         components.FileTypeFile.ToPointer(),
 				Path:         optionalnullable.From(types.String("/Documents/sample.jpg")),

@@ -71,7 +71,7 @@ export type TrialBalance = {
   /**
    * The date the balances are reported as of. Connectors that only report per period round the requested date up to the end of its period; this field returns the date actually used.
    */
-  endDate: string;
+  endDate?: string | undefined;
   /**
    * Indicates the associated currency for an amount of money. Values correspond to [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217).
    */
@@ -79,7 +79,7 @@ export type TrialBalance = {
   /**
    * One line per ledger account with a non-zero balance, plus any line the connector adds to make the report complete (see `line_type`).
    */
-  accounts: Array<Accounts>;
+  accounts?: Array<Accounts> | undefined;
   /**
    * The sum of the debit column.
    */
@@ -142,9 +142,9 @@ export const TrialBalance$inboundSchema: z.ZodType<
   z.object({
     report_name: z.nullable(types.string()).optional(),
     start_date: z.nullable(types.string()).optional(),
-    end_date: types.string(),
+    end_date: types.optional(types.string()),
     currency: z.nullable(Currency$inboundSchema).optional(),
-    accounts: z.array(z.lazy(() => Accounts$inboundSchema)),
+    accounts: types.optional(z.array(z.lazy(() => Accounts$inboundSchema))),
     total_debit: z.nullable(types.number()).optional(),
     total_credit: z.nullable(types.number()).optional(),
     custom_mappings: z.nullable(z.record(z.any())).optional(),

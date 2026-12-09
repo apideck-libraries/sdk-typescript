@@ -27,7 +27,7 @@ export type EmployeePayroll = {
   /**
    * Whether or not the payroll has been successfully processed. Note that processed payrolls cannot be updated.
    */
-  processed: boolean | null;
+  processed?: boolean | null | undefined;
   /**
    * The date the payroll was processed.
    */
@@ -35,15 +35,15 @@ export type EmployeePayroll = {
   /**
    * The date on which employees will be paid for the payroll.
    */
-  checkDate: string | null;
+  checkDate?: string | null | undefined;
   /**
    * The start date, inclusive, of the pay period.
    */
-  startDate: string | null;
+  startDate?: string | null | undefined;
   /**
    * The end date, inclusive, of the pay period.
    */
-  endDate: string | null;
+  endDate?: string | null | undefined;
   /**
    * The overview of the payroll totals.
    */
@@ -64,11 +64,11 @@ export const EmployeePayroll$inboundSchema: z.ZodType<
     id: types.nullable(types.string()),
     employee_id: z.nullable(types.string()).optional(),
     company_id: z.nullable(types.string()).optional(),
-    processed: types.nullable(types.boolean()),
+    processed: z.nullable(types.boolean()).optional(),
     processed_date: z.nullable(types.string()).optional(),
-    check_date: types.nullable(types.string()),
-    start_date: types.nullable(types.string()),
-    end_date: types.nullable(types.string()),
+    check_date: z.nullable(types.string()).optional(),
+    start_date: z.nullable(types.string()).optional(),
+    end_date: z.nullable(types.string()).optional(),
     totals: types.optional(PayrollTotals$inboundSchema),
     compensations: types.optional(z.array(Compensation$inboundSchema)),
   }).transform((v) => {

@@ -37,7 +37,7 @@ type List struct {
 	// The unique identifier of the List.
 	ID string `json:"id"`
 	// The name of the List.
-	Name string `json:"name"`
+	Name *string `json:"name,omitempty"`
 	// The description of the List.
 	Description optionalnullable.OptionalNullable[string] `json:"description,omitempty"`
 	// Whether the List is static (a fixed set of records) or dynamic (a saved segment that is automatically kept up to date based on filter criteria).
@@ -79,7 +79,7 @@ func (l List) MarshalJSON() ([]byte, error) {
 }
 
 func (l *List) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &l, "", false, []string{"id", "name"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &l, "", false, []string{"id"}); err != nil {
 		return err
 	}
 	return nil
@@ -92,9 +92,9 @@ func (o *List) GetID() string {
 	return o.ID
 }
 
-func (o *List) GetName() string {
+func (o *List) GetName() *string {
 	if o == nil {
-		return ""
+		return nil
 	}
 	return o.Name
 }

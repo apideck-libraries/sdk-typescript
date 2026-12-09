@@ -178,7 +178,7 @@ export type Reports = {
 };
 
 export type BalanceSheet = {
-  reports: Array<Reports>;
+  reports?: Array<Reports> | undefined;
 };
 
 /** @internal */
@@ -352,7 +352,7 @@ export const BalanceSheet$inboundSchema: z.ZodType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
-    reports: z.array(z.lazy(() => Reports$inboundSchema)),
+    reports: types.optional(z.array(z.lazy(() => Reports$inboundSchema))),
   })
 );
 

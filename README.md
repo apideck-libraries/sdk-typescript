@@ -447,6 +447,14 @@ run();
 * [update](docs/sdks/taxrates/README.md#update) - Update Tax Rate
 * [delete](docs/sdks/taxrates/README.md#delete) - Delete Tax Rate
 
+### [Accounting.TimeEntries](docs/sdks/timeentries/README.md)
+
+* [list](docs/sdks/timeentries/README.md#list) - List Time Entries
+* [create](docs/sdks/timeentries/README.md#create) - Create Time Entry
+* [get](docs/sdks/timeentries/README.md#get) - Get Time Entry
+* [update](docs/sdks/timeentries/README.md#update) - Update Time Entry
+* [delete](docs/sdks/timeentries/README.md#delete) - Delete Time Entry
+
 ### [Accounting.TrackingCategories](docs/sdks/trackingcategories/README.md)
 
 * [list](docs/sdks/trackingcategories/README.md#list) - List Tracking Categories
@@ -1035,6 +1043,11 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`accountingTaxRatesGet`](docs/sdks/taxrates/README.md#get) - Get Tax Rate
 - [`accountingTaxRatesList`](docs/sdks/taxrates/README.md#list) - List Tax Rates
 - [`accountingTaxRatesUpdate`](docs/sdks/taxrates/README.md#update) - Update Tax Rate
+- [`accountingTimeEntriesCreate`](docs/sdks/timeentries/README.md#create) - Create Time Entry
+- [`accountingTimeEntriesDelete`](docs/sdks/timeentries/README.md#delete) - Delete Time Entry
+- [`accountingTimeEntriesGet`](docs/sdks/timeentries/README.md#get) - Get Time Entry
+- [`accountingTimeEntriesList`](docs/sdks/timeentries/README.md#list) - List Time Entries
+- [`accountingTimeEntriesUpdate`](docs/sdks/timeentries/README.md#update) - Update Time Entry
 - [`accountingTrackingCategoriesCreate`](docs/sdks/trackingcategories/README.md#create) - Create Tracking Category
 - [`accountingTrackingCategoriesCreateBatch`](docs/sdks/trackingcategories/README.md#createbatch) - Create Tracking Categories in batch
 - [`accountingTrackingCategoriesDelete`](docs/sdks/trackingcategories/README.md#delete) - Delete Tracking Category
@@ -1523,8 +1536,8 @@ run();
 
 
 **Inherit from [`ApideckError`](./src/models/errors/apideckerror.ts)**:
-* [`Unauthorized`](./src/models/errors/unauthorized.ts): Unauthorized. Status code `401`. Applicable to 6 of 384 methods.*
-* [`ConflictResponse`](./src/models/errors/conflictresponse.ts): Conflict — a connection already exists for the target connector. Status code `409`. Applicable to 1 of 384 methods.*
+* [`Unauthorized`](./src/models/errors/unauthorized.ts): Unauthorized. Status code `401`. Applicable to 6 of 389 methods.*
+* [`ConflictResponse`](./src/models/errors/conflictresponse.ts): Conflict — a connection already exists for the target connector. Status code `409`. Applicable to 1 of 389 methods.*
 * [`ResponseValidationError`](./src/models/errors/responsevalidationerror.ts): Type mismatch between the data returned from the server and the structure expected by the SDK. See `error.rawValue` for the raw value and `error.pretty()` for a nicely formatted multi-line string.
 
 </details>

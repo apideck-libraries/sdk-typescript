@@ -55,8 +55,8 @@ func testAccountingCompaniesAllAccountingCompaniesAll0(w http.ResponseWriter, re
 		Operation:  "all",
 		Data: []components.AccountingConnectionCompany{
 			components.AccountingConnectionCompany{
-				ID:   "12345",
-				Name: "Acme Corporation",
+				ID:   types.String("12345"),
+				Name: types.String("Acme Corporation"),
 			},
 		},
 		Meta: &components.Meta{

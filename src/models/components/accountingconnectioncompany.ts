@@ -15,11 +15,11 @@ export type AccountingConnectionCompany = {
   /**
    * Unique identifier for the company in the downstream system. Use this value in the x-apideck-company-id header to scope requests to this company.
    */
-  id: string;
+  id?: string | undefined;
   /**
    * Display name of the company
    */
-  name: string;
+  name?: string | undefined;
 };
 
 /** @internal */
@@ -29,8 +29,8 @@ export const AccountingConnectionCompany$inboundSchema: z.ZodType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
-    id: types.string(),
-    name: types.string(),
+    id: types.optional(types.string()),
+    name: types.optional(types.string()),
   })
 );
 

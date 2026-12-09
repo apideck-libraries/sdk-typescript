@@ -352,7 +352,7 @@ type ProfitAndLoss struct {
 	// A unique identifier for an object.
 	ID *string `json:"id,omitempty"`
 	// The name of the report
-	ReportName string `json:"report_name"`
+	ReportName *string `json:"report_name,omitempty"`
 	// The start date of the report
 	StartDate *string `json:"start_date,omitempty"`
 	// The end date of the report
@@ -360,11 +360,11 @@ type ProfitAndLoss struct {
 	// Indicates the associated currency for an amount of money. Values correspond to [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217).
 	Currency optionalnullable.OptionalNullable[Currency] `json:"currency,omitempty"`
 	// The operating income accounts
-	Income Income `json:"income"`
+	Income *Income `json:"income,omitempty"`
 	// The cost of goods sold accounts
 	CostOfGoodsSold *CostOfGoodsSold `json:"cost_of_goods_sold,omitempty"`
 	// The operating expenses accounts
-	Expenses Expenses `json:"expenses"`
+	Expenses *Expenses `json:"expenses,omitempty"`
 	// The other income accounts
 	OtherIncome *OtherIncome `json:"other_income,omitempty"`
 	// The other expenses accounts
@@ -387,9 +387,9 @@ func (o *ProfitAndLoss) GetID() *string {
 	return o.ID
 }
 
-func (o *ProfitAndLoss) GetReportName() string {
+func (o *ProfitAndLoss) GetReportName() *string {
 	if o == nil {
-		return ""
+		return nil
 	}
 	return o.ReportName
 }
@@ -415,9 +415,9 @@ func (o *ProfitAndLoss) GetCurrency() optionalnullable.OptionalNullable[Currency
 	return o.Currency
 }
 
-func (o *ProfitAndLoss) GetIncome() Income {
+func (o *ProfitAndLoss) GetIncome() *Income {
 	if o == nil {
-		return Income{}
+		return nil
 	}
 	return o.Income
 }
@@ -429,9 +429,9 @@ func (o *ProfitAndLoss) GetCostOfGoodsSold() *CostOfGoodsSold {
 	return o.CostOfGoodsSold
 }
 
-func (o *ProfitAndLoss) GetExpenses() Expenses {
+func (o *ProfitAndLoss) GetExpenses() *Expenses {
 	if o == nil {
-		return Expenses{}
+		return nil
 	}
 	return o.Expenses
 }

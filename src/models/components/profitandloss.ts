@@ -188,7 +188,7 @@ export type ProfitAndLoss = {
   /**
    * The name of the report
    */
-  reportName: string;
+  reportName?: string | undefined;
   /**
    * The start date of the report
    */
@@ -204,7 +204,7 @@ export type ProfitAndLoss = {
   /**
    * The operating income accounts
    */
-  income: Income;
+  income?: Income | undefined;
   /**
    * The cost of goods sold accounts
    */
@@ -212,7 +212,7 @@ export type ProfitAndLoss = {
   /**
    * The operating expenses accounts
    */
-  expenses: Expenses;
+  expenses?: Expenses | undefined;
   /**
    * The other income accounts
    */
@@ -399,15 +399,15 @@ export const ProfitAndLoss$inboundSchema: z.ZodType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     id: types.optional(types.string()),
-    report_name: types.string(),
+    report_name: types.optional(types.string()),
     start_date: types.optional(types.string()),
     end_date: types.optional(types.string()),
     currency: z.nullable(Currency$inboundSchema).optional(),
-    income: z.lazy(() => Income$inboundSchema),
+    income: types.optional(z.lazy(() => Income$inboundSchema)),
     cost_of_goods_sold: types.optional(
       z.lazy(() => CostOfGoodsSold$inboundSchema),
     ),
-    expenses: z.lazy(() => Expenses$inboundSchema),
+    expenses: types.optional(z.lazy(() => Expenses$inboundSchema)),
     other_income: types.optional(z.lazy(() => OtherIncome$inboundSchema)),
     other_expenses: types.optional(z.lazy(() => OtherExpenses$inboundSchema)),
     uncategorized_accounts: types.optional(
