@@ -5,6 +5,10 @@
 import * as z from "zod/v3";
 import { remap as remap$ } from "../../lib/primitives.js";
 import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
+import {
+  ConsumerScope,
+  ConsumerScope$outboundSchema,
+} from "./consumerscope.js";
 import { Status, Status$outboundSchema } from "./status.js";
 import {
   WebhookEventType,
@@ -28,6 +32,10 @@ export type UpdateWebhookRequest = {
    * The list of subscribed events for this webhook. [`*`] indicates that all events are enabled.
    */
   events?: Array<WebhookEventType> | undefined;
+  /**
+   * Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+   */
+  consumerScope?: ConsumerScope | undefined;
 };
 
 /** @internal */
@@ -36,6 +44,7 @@ export type UpdateWebhookRequest$Outbound = {
   status?: string | undefined;
   delivery_url?: string | undefined;
   events?: Array<string> | undefined;
+  consumer_scope?: string | undefined;
 };
 
 /** @internal */
@@ -49,9 +58,11 @@ export const UpdateWebhookRequest$outboundSchema: z.ZodType<
     status: Status$outboundSchema.optional(),
     deliveryUrl: z.string().optional(),
     events: z.array(WebhookEventType$outboundSchema).optional(),
+    consumerScope: ConsumerScope$outboundSchema.optional(),
   }).transform((v) => {
     return remap$(v, {
       deliveryUrl: "delivery_url",
+      consumerScope: "consumer_scope",
     });
   })
 );

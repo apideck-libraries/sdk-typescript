@@ -4,12 +4,18 @@
 
 import { ClientSDK } from "../lib/sdks.js";
 import { EventLogs } from "./eventlogs.lazy.js";
+import { WebhookConsumers } from "./webhookconsumers.lazy.js";
 import { Webhooks } from "./webhooks.lazy.js";
 
 export class Webhook extends ClientSDK {
   private _webhooks?: Webhooks;
   get webhooks(): Webhooks {
     return (this._webhooks ??= new Webhooks(this._options));
+  }
+
+  private _webhookConsumers?: WebhookConsumers;
+  get webhookConsumers(): WebhookConsumers {
+    return (this._webhookConsumers ??= new WebhookConsumers(this._options));
   }
 
   private _eventLogs?: EventLogs;

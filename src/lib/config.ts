@@ -11,7 +11,18 @@ import { Params, pathToFunc } from "./url.js";
  * Contains the list of servers available to the SDK
  */
 export const ServerList = [
+  /**
+   * EU
+   */
   "https://unify.apideck.com",
+  /**
+   * EU
+   */
+  "https://unify-eu.apideck.com",
+  /**
+   * US
+   */
+  "https://unify-us.apideck.com",
 ] as const;
 
 export type SDKOptions = {
@@ -67,8 +78,8 @@ export function serverURLFromOptions(options: SDKOptions): URL | null {
 
 export const SDK_METADATA = {
   language: "typescript",
-  openapiDocVersion: "10.105.0",
-  sdkVersion: "0.68.0",
-  genVersion: "2.969.7",
-  userAgent: "speakeasy-sdk/typescript 0.68.0 2.969.7 10.105.0 @apideck/unify",
+  openapiDocVersion: "10.107.0",
+  sdkVersion: "0.69.0",
+  genVersion: "2.970.2",
+  userAgent: "speakeasy-sdk/typescript 0.69.0 2.970.2 10.107.0 @apideck/unify",
 } as const;

@@ -10,6 +10,7 @@ import { OpenEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
+import { ConsumerScope, ConsumerScope$inboundSchema } from "./consumerscope.js";
 import { Status, Status$inboundSchema } from "./status.js";
 import { UnifiedApiId, UnifiedApiId$inboundSchema } from "./unifiedapiid.js";
 import {
@@ -62,6 +63,14 @@ export type Webhook = {
    */
   events: Array<WebhookEventType>;
   /**
+   * Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+   */
+  consumerScope: ConsumerScope;
+  /**
+   * Number of consumers linked to the webhook. Always 0 when `consumer_scope` is `all`.
+   */
+  consumerCount: number;
+  /**
    * The date and time when the object was last updated.
    */
   updatedAt?: Date | null | undefined;
@@ -90,6 +99,8 @@ export const Webhook$inboundSchema: z.ZodType<Webhook, z.ZodTypeDef, unknown> =
       delivery_url: types.string(),
       execute_base_url: types.string(),
       events: z.array(WebhookEventType$inboundSchema),
+      consumer_scope: ConsumerScope$inboundSchema,
+      consumer_count: types.number(),
       updated_at: z.nullable(types.date()).optional(),
       created_at: z.nullable(types.date()).optional(),
     }).transform((v) => {
@@ -98,6 +109,8 @@ export const Webhook$inboundSchema: z.ZodType<Webhook, z.ZodTypeDef, unknown> =
         "disabled_reason": "disabledReason",
         "delivery_url": "deliveryUrl",
         "execute_base_url": "executeBaseUrl",
+        "consumer_scope": "consumerScope",
+        "consumer_count": "consumerCount",
         "updated_at": "updatedAt",
         "created_at": "createdAt",
       });

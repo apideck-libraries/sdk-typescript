@@ -837,6 +837,13 @@ run();
 
 * [list](docs/sdks/eventlogs/README.md#list) - List event logs
 
+### [Webhook.WebhookConsumers](docs/sdks/webhookconsumers/README.md)
+
+* [list](docs/sdks/webhookconsumers/README.md#list) - List webhook consumers
+* [create](docs/sdks/webhookconsumers/README.md#create) - Add webhook consumers
+* [get](docs/sdks/webhookconsumers/README.md#get) - Get webhook consumer
+* [delete](docs/sdks/webhookconsumers/README.md#delete) - Remove webhook consumer
+
 ### [Webhook.Webhooks](docs/sdks/webhooks/README.md)
 
 * [list](docs/sdks/webhooks/README.md#list) - List webhook subscriptions
@@ -1247,6 +1254,10 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`vaultSessionsCreate`](docs/sdks/sessions/README.md#create) - Create Session
 - [`vaultValidateConnectionState`](docs/sdks/validateconnection/README.md#state) - Validate Connection State
 - [`webhookEventLogsList`](docs/sdks/eventlogs/README.md#list) - List event logs
+- [`webhookWebhookConsumersCreate`](docs/sdks/webhookconsumers/README.md#create) - Add webhook consumers
+- [`webhookWebhookConsumersDelete`](docs/sdks/webhookconsumers/README.md#delete) - Remove webhook consumer
+- [`webhookWebhookConsumersGet`](docs/sdks/webhookconsumers/README.md#get) - Get webhook consumer
+- [`webhookWebhookConsumersList`](docs/sdks/webhookconsumers/README.md#list) - List webhook consumers
 - [`webhookWebhooksCreate`](docs/sdks/webhooks/README.md#create) - Create webhook subscription
 - [`webhookWebhooksDelete`](docs/sdks/webhooks/README.md#delete) - Delete webhook subscription
 - [`webhookWebhooksGet`](docs/sdks/webhooks/README.md#get) - Get webhook subscription
@@ -1536,8 +1547,8 @@ run();
 
 
 **Inherit from [`ApideckError`](./src/models/errors/apideckerror.ts)**:
-* [`Unauthorized`](./src/models/errors/unauthorized.ts): Unauthorized. Status code `401`. Applicable to 6 of 389 methods.*
-* [`ConflictResponse`](./src/models/errors/conflictresponse.ts): Conflict — a connection already exists for the target connector. Status code `409`. Applicable to 1 of 389 methods.*
+* [`Unauthorized`](./src/models/errors/unauthorized.ts): Unauthorized. Status code `401`. Applicable to 6 of 393 methods.*
+* [`ConflictResponse`](./src/models/errors/conflictresponse.ts): Conflict — a connection already exists for the target connector. Status code `409`. Applicable to 3 of 393 methods.*
 * [`ResponseValidationError`](./src/models/errors/responsevalidationerror.ts): Type mismatch between the data returned from the server and the structure expected by the SDK. See `error.rawValue` for the raw value and `error.pretty()` for a nicely formatted multi-line string.
 
 </details>
@@ -1548,14 +1559,62 @@ run();
 <!-- Start Server Selection [server] -->
 ## Server Selection
 
-### Override Server URL Per-Client
+### Select Server by Index
 
-The default server can be overridden globally by passing a URL to the `serverURL: string` optional parameter when initializing the SDK client instance. For example:
+You can override the default server globally by passing a server index to the `serverIdx: number` optional parameter when initializing the SDK client instance. The selected server will then be used as the default on the operations that use it. This table lists the indexes associated with the available servers:
+
+| #   | Server                         | Description |
+| --- | ------------------------------ | ----------- |
+| 0   | `https://unify.apideck.com`    | EU          |
+| 1   | `https://unify-eu.apideck.com` | EU          |
+| 2   | `https://unify-us.apideck.com` | US          |
+
+#### Example
+
 ```typescript
 import { Apideck } from "@apideck/unify";
 
 const apideck = new Apideck({
-  serverURL: "https://unify.apideck.com",
+  serverIdx: 0,
+  consumerId: "test-consumer",
+  appId: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX",
+  apiKey: process.env["APIDECK_API_KEY"] ?? "",
+});
+
+async function run() {
+  const result = await apideck.accounting.taxRates.list({
+    serviceId: "salesforce",
+    companyId: "12345",
+    filter: {
+      assets: true,
+      equity: true,
+      expenses: true,
+      liabilities: true,
+      revenue: true,
+    },
+    passThrough: {
+      "search": "San Francisco",
+    },
+    fields: "id,updated_at",
+  });
+
+  for await (const page of result) {
+    console.log(page);
+  }
+}
+
+run();
+
+```
+
+### Override Server URL Per-Client
+
+The default server can also be overridden globally by passing a URL to the `serverURL: string` optional parameter when initializing the SDK client instance. For example:
+```typescript
+import { Apideck } from "@apideck/unify";
+
+const apideck = new Apideck({
+  serverURL: "https://unify-us.apideck.com",
   consumerId: "test-consumer",
   appId: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX",
   apiKey: process.env["APIDECK_API_KEY"] ?? "",

@@ -17,6 +17,10 @@ type CreateWebhookRequest struct {
 	DeliveryURL string `json:"delivery_url"`
 	// The list of subscribed events for this webhook. [`*`] indicates that all events are enabled.
 	Events []WebhookEventType `json:"events"`
+	// Consumers to link to the webhook. With `consumer_scope: included` (the default when this list is given on create, and the scope that linking sets on a webhook for all consumers), the webhook receives only the events of the linked consumers. With `consumer_scope: excluded`, it receives the events of every consumer except the linked ones. On create, not allowed with `consumer_scope: all`. Consumer ids match exactly. Adding the same consumer again has no effect. Available on Enterprise plans.
+	ConsumerIds []string `json:"consumer_ids,omitempty"`
+	// Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+	ConsumerScope *ConsumerScope `json:"consumer_scope,omitempty"`
 }
 
 func (o *CreateWebhookRequest) GetDescription() optionalnullable.OptionalNullable[string] {
@@ -52,4 +56,18 @@ func (o *CreateWebhookRequest) GetEvents() []WebhookEventType {
 		return []WebhookEventType{}
 	}
 	return o.Events
+}
+
+func (o *CreateWebhookRequest) GetConsumerIds() []string {
+	if o == nil {
+		return nil
+	}
+	return o.ConsumerIds
+}
+
+func (o *CreateWebhookRequest) GetConsumerScope() *ConsumerScope {
+	if o == nil {
+		return nil
+	}
+	return o.ConsumerScope
 }

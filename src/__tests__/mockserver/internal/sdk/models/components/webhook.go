@@ -38,6 +38,10 @@ type Webhook struct {
 	ExecuteBaseURL string `json:"execute_base_url"`
 	// The list of subscribed events for this webhook. [`*`] indicates that all events are enabled.
 	Events []WebhookEventType `json:"events"`
+	// Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+	ConsumerScope ConsumerScope `json:"consumer_scope"`
+	// Number of consumers linked to the webhook. Always 0 when `consumer_scope` is `all`.
+	ConsumerCount int64 `json:"consumer_count"`
 	// The date and time when the object was last updated.
 	UpdatedAt optionalnullable.OptionalNullable[time.Time] `json:"updated_at,omitempty"`
 	// The date and time when the object was created.
@@ -49,7 +53,7 @@ func (w Webhook) MarshalJSON() ([]byte, error) {
 }
 
 func (w *Webhook) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &w, "", false, []string{"unified_api", "status", "delivery_url", "execute_base_url", "events"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &w, "", false, []string{"unified_api", "status", "delivery_url", "execute_base_url", "events", "consumer_scope", "consumer_count"}); err != nil {
 		return err
 	}
 	return nil
@@ -109,6 +113,20 @@ func (o *Webhook) GetEvents() []WebhookEventType {
 		return []WebhookEventType{}
 	}
 	return o.Events
+}
+
+func (o *Webhook) GetConsumerScope() ConsumerScope {
+	if o == nil {
+		return ConsumerScope("")
+	}
+	return o.ConsumerScope
+}
+
+func (o *Webhook) GetConsumerCount() int64 {
+	if o == nil {
+		return 0
+	}
+	return o.ConsumerCount
 }
 
 func (o *Webhook) GetUpdatedAt() optionalnullable.OptionalNullable[time.Time] {

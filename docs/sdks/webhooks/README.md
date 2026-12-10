@@ -377,6 +377,7 @@ run();
 | errors.UnauthorizedResponse    | 401                            | application/json               |
 | errors.PaymentRequiredResponse | 402                            | application/json               |
 | errors.NotFoundResponse        | 404                            | application/json               |
+| errors.ConflictResponse        | 409                            | application/json               |
 | errors.UnprocessableResponse   | 422                            | application/json               |
 | errors.APIError                | 4XX, 5XX                       | \*/\*                          |
 
