@@ -5,6 +5,10 @@
 import * as z from "zod/v3";
 import { remap as remap$ } from "../../lib/primitives.js";
 import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
+import {
+  ConsumerScope,
+  ConsumerScope$outboundSchema,
+} from "./consumerscope.js";
 import { Status, Status$outboundSchema } from "./status.js";
 import { UnifiedApiId, UnifiedApiId$outboundSchema } from "./unifiedapiid.js";
 import {
@@ -33,6 +37,14 @@ export type CreateWebhookRequest = {
    * The list of subscribed events for this webhook. [`*`] indicates that all events are enabled.
    */
   events: Array<WebhookEventType>;
+  /**
+   * Consumers to link to the webhook. With `consumer_scope: included` (the default when this list is given on create, and the scope that linking sets on a webhook for all consumers), the webhook receives only the events of the linked consumers. With `consumer_scope: excluded`, it receives the events of every consumer except the linked ones. On create, not allowed with `consumer_scope: all`. Consumer ids match exactly. Adding the same consumer again has no effect. Available on Enterprise plans.
+   */
+  consumerIds?: Array<string> | undefined;
+  /**
+   * Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+   */
+  consumerScope?: ConsumerScope | undefined;
 };
 
 /** @internal */
@@ -42,6 +54,8 @@ export type CreateWebhookRequest$Outbound = {
   status: string;
   delivery_url: string;
   events: Array<string>;
+  consumer_ids?: Array<string> | undefined;
+  consumer_scope?: string | undefined;
 };
 
 /** @internal */
@@ -56,10 +70,14 @@ export const CreateWebhookRequest$outboundSchema: z.ZodType<
     status: Status$outboundSchema,
     deliveryUrl: z.string(),
     events: z.array(WebhookEventType$outboundSchema),
+    consumerIds: z.array(z.string()).optional(),
+    consumerScope: ConsumerScope$outboundSchema.optional(),
   }).transform((v) => {
     return remap$(v, {
       unifiedApi: "unified_api",
       deliveryUrl: "delivery_url",
+      consumerIds: "consumer_ids",
+      consumerScope: "consumer_scope",
     });
   })
 );

@@ -22,6 +22,8 @@ let value: GetWebhookResponse = {
       "vault.connection.created",
       "vault.connection.updated",
     ],
+    consumerScope: "all",
+    consumerCount: 0,
     updatedAt: new Date("2020-09-30T07:43:32.000Z"),
     createdAt: new Date("2020-09-30T07:43:32.000Z"),
   },

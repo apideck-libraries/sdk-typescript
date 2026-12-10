@@ -15,6 +15,7 @@ let value: WebhookWebhooksUpdateRequest = {
       "vault.connection.created",
       "vault.connection.updated",
     ],
+    consumerScope: "all",
   },
 };
 ```

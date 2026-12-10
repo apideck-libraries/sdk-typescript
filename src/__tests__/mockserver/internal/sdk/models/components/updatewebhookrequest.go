@@ -15,6 +15,8 @@ type UpdateWebhookRequest struct {
 	DeliveryURL *string `json:"delivery_url,omitempty"`
 	// The list of subscribed events for this webhook. [`*`] indicates that all events are enabled.
 	Events []WebhookEventType `json:"events,omitempty"`
+	// Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+	ConsumerScope *ConsumerScope `json:"consumer_scope,omitempty"`
 }
 
 func (o *UpdateWebhookRequest) GetDescription() optionalnullable.OptionalNullable[string] {
@@ -43,4 +45,11 @@ func (o *UpdateWebhookRequest) GetEvents() []WebhookEventType {
 		return nil
 	}
 	return o.Events
+}
+
+func (o *UpdateWebhookRequest) GetConsumerScope() *ConsumerScope {
+	if o == nil {
+		return nil
+	}
+	return o.ConsumerScope
 }

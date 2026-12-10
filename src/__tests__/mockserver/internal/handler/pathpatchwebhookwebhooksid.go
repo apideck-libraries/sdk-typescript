@@ -67,8 +67,10 @@ func testWebhookWebhooksUpdateWebhookWebhooksUpdate0(w http.ResponseWriter, req 
 				components.WebhookEventTypeVaultConnectionCreated,
 				components.WebhookEventTypeVaultConnectionUpdated,
 			},
-			UpdatedAt: optionalnullable.From(types.MustNewTimeFromString("2020-09-30T07:43:32.000Z")),
-			CreatedAt: optionalnullable.From(types.MustNewTimeFromString("2020-09-30T07:43:32.000Z")),
+			ConsumerScope: components.ConsumerScopeAll,
+			ConsumerCount: 0,
+			UpdatedAt:     optionalnullable.From(types.MustNewTimeFromString("2020-09-30T07:43:32.000Z")),
+			CreatedAt:     optionalnullable.From(types.MustNewTimeFromString("2020-09-30T07:43:32.000Z")),
 		},
 	}
 	respBodyBytes, err := utils.MarshalJSON(respBody, "", true)
