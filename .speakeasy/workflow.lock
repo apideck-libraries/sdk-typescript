@@ -2,19 +2,19 @@ speakeasyVersion: 1.814.2
 sources:
     Apideck-OAS:
         sourceNamespace: apideck-oas
-        sourceRevisionDigest: sha256:bf0ed5c2f0a3a46c4f3dff918c2a5fa2b832b9e02db823eea2aa746eddcb00c5
-        sourceBlobDigest: sha256:422703e65d7742cf8d47c9d9338202cc17932e9d560ae9cd0dd4f5a045337348
+        sourceRevisionDigest: sha256:5757c3176fbe8bb941153c03c68d8e57508c04d4bbddec60158b89277e54e488
+        sourceBlobDigest: sha256:54d8ebbcee0b8551f9e433e82c06e204b69005aa05942a0d90075fb5f1e80629
         tags:
             - latest
-            - 10.107.0
+            - 10.108.2
 targets:
     apideck:
         source: Apideck-OAS
         sourceNamespace: apideck-oas
-        sourceRevisionDigest: sha256:bf0ed5c2f0a3a46c4f3dff918c2a5fa2b832b9e02db823eea2aa746eddcb00c5
-        sourceBlobDigest: sha256:422703e65d7742cf8d47c9d9338202cc17932e9d560ae9cd0dd4f5a045337348
+        sourceRevisionDigest: sha256:5757c3176fbe8bb941153c03c68d8e57508c04d4bbddec60158b89277e54e488
+        sourceBlobDigest: sha256:54d8ebbcee0b8551f9e433e82c06e204b69005aa05942a0d90075fb5f1e80629
         codeSamplesNamespace: apideck-oas-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:bb51918a9655d3dc35faf7faaef5b90d9edf6dcac6af1252b8a0de9fe5360081
+        codeSamplesRevisionDigest: sha256:4b385ea2ba9c3b1a4df16b1ec540483d18202a414d1abb0f7f7376a5b7cfbb14
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
