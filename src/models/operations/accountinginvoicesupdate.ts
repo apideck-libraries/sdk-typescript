@@ -35,7 +35,7 @@ export type AccountingInvoicesUpdateRequest = {
    */
   appId?: string | undefined;
   /**
-   * Provide the service id you want to call (e.g., pipedrive). Only needed when a consumer has activated multiple integrations for a Unified API.
+   * Provide the service id you want to call (e.g., pipedrive). Required when the consumer has more than one usable connection for this Unified API; without it the request is rejected with a 400 listing the service ids of those connections.
    */
   serviceId?: string | undefined;
   /**

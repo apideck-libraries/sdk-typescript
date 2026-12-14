@@ -2,6 +2,11 @@
 
 package components
 
+import (
+	"mockserver/internal/sdk/utils"
+	"time"
+)
+
 type OpportunitiesFilter struct {
 	// Title of the opportunity to filter on
 	Title *string `queryParam:"name=title"`
@@ -18,7 +23,19 @@ type OpportunitiesFilter struct {
 	// Owner ID to filter on
 	OwnerID *string `queryParam:"name=owner_id"`
 	// Primary contact ID to filter on
-	PrimaryContactID *string `queryParam:"name=primary_contact_id"`
+	PrimaryContactID *string    `queryParam:"name=primary_contact_id"`
+	UpdatedSince     *time.Time `queryParam:"name=updated_since"`
+}
+
+func (o OpportunitiesFilter) MarshalJSON() ([]byte, error) {
+	return utils.MarshalJSON(o, "", false)
+}
+
+func (o *OpportunitiesFilter) UnmarshalJSON(data []byte) error {
+	if err := utils.UnmarshalJSON(data, &o, "", false, nil); err != nil {
+		return err
+	}
+	return nil
 }
 
 func (o *OpportunitiesFilter) GetTitle() *string {
@@ -75,4 +92,11 @@ func (o *OpportunitiesFilter) GetPrimaryContactID() *string {
 		return nil
 	}
 	return o.PrimaryContactID
+}
+
+func (o *OpportunitiesFilter) GetUpdatedSince() *time.Time {
+	if o == nil {
+		return nil
+	}
+	return o.UpdatedSince
 }

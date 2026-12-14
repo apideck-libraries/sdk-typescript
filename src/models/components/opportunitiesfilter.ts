@@ -39,6 +39,7 @@ export type OpportunitiesFilter = {
    * Primary contact ID to filter on
    */
   primaryContactId?: string | undefined;
+  updatedSince?: Date | undefined;
 };
 
 /** @internal */
@@ -51,6 +52,7 @@ export type OpportunitiesFilter$Outbound = {
   company_id?: string | undefined;
   owner_id?: string | undefined;
   primary_contact_id?: string | undefined;
+  updated_since?: string | undefined;
 };
 
 /** @internal */
@@ -68,6 +70,7 @@ export const OpportunitiesFilter$outboundSchema: z.ZodType<
     companyId: z.string().optional(),
     ownerId: z.string().optional(),
     primaryContactId: z.string().optional(),
+    updatedSince: z.date().transform(v => v.toISOString()).optional(),
   }).transform((v) => {
     return remap$(v, {
       statusId: "status_id",
@@ -76,6 +79,7 @@ export const OpportunitiesFilter$outboundSchema: z.ZodType<
       companyId: "company_id",
       ownerId: "owner_id",
       primaryContactId: "primary_contact_id",
+      updatedSince: "updated_since",
     });
   })
 );
