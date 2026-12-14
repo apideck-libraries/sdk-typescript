@@ -27,6 +27,7 @@ export type LeadsFilter = {
    * Phone number of the lead to filter on
    */
   phoneNumber?: string | undefined;
+  updatedSince?: Date | undefined;
 };
 
 /** @internal */
@@ -36,6 +37,7 @@ export type LeadsFilter$Outbound = {
   last_name?: string | undefined;
   email?: string | undefined;
   phone_number?: string | undefined;
+  updated_since?: string | undefined;
 };
 
 /** @internal */
@@ -50,11 +52,13 @@ export const LeadsFilter$outboundSchema: z.ZodType<
     lastName: z.string().optional(),
     email: z.string().optional(),
     phoneNumber: z.string().optional(),
+    updatedSince: z.date().transform(v => v.toISOString()).optional(),
   }).transform((v) => {
     return remap$(v, {
       firstName: "first_name",
       lastName: "last_name",
       phoneNumber: "phone_number",
+      updatedSince: "updated_since",
     });
   })
 );

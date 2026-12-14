@@ -2,6 +2,11 @@
 
 package components
 
+import (
+	"mockserver/internal/sdk/utils"
+	"time"
+)
+
 type LeadsFilter struct {
 	// Name of the lead to filter on
 	Name *string `queryParam:"name=name"`
@@ -12,7 +17,19 @@ type LeadsFilter struct {
 	// E-mail of the lead to filter on
 	Email *string `queryParam:"name=email"`
 	// Phone number of the lead to filter on
-	PhoneNumber *string `queryParam:"name=phone_number"`
+	PhoneNumber  *string    `queryParam:"name=phone_number"`
+	UpdatedSince *time.Time `queryParam:"name=updated_since"`
+}
+
+func (l LeadsFilter) MarshalJSON() ([]byte, error) {
+	return utils.MarshalJSON(l, "", false)
+}
+
+func (l *LeadsFilter) UnmarshalJSON(data []byte) error {
+	if err := utils.UnmarshalJSON(data, &l, "", false, nil); err != nil {
+		return err
+	}
+	return nil
 }
 
 func (o *LeadsFilter) GetName() *string {
@@ -48,4 +65,11 @@ func (o *LeadsFilter) GetPhoneNumber() *string {
 		return nil
 	}
 	return o.PhoneNumber
+}
+
+func (o *LeadsFilter) GetUpdatedSince() *time.Time {
+	if o == nil {
+		return nil
+	}
+	return o.UpdatedSince
 }
