@@ -1,6 +1,6 @@
 {
   "name": "@apideck/unify",
-  "version": "0.71.1",
+  "version": "0.72.0",
   "author": "Speakeasy",
   "main": "./index.js",
   "sideEffects": false,

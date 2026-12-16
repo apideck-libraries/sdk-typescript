@@ -14,6 +14,7 @@ let value: GetLogsResponse = {
     {
       apiStyle: "REST",
       baseUrl: "unify.apideck.com",
+      billedCount: 2,
       childRequest: false,
       consumerId: "test-consumer",
       duration: 2220.379304,

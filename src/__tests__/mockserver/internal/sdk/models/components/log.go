@@ -77,6 +77,8 @@ type Log struct {
 	APIStyle string `json:"api_style"`
 	// The Apideck base URL the request was made to.
 	BaseURL string `json:"base_url"`
+	// Number of calls this request was billed: 1 for the request itself, plus 1 for each additional billed call made on its behalf, such as workflow steps, lookups and pages fetched after the first. Set on Unify and Proxy parent requests only. Null on child requests, on other requests and on requests logged before this field was added.
+	BilledCount optionalnullable.OptionalNullable[int64] `json:"billed_count,omitempty"`
 	// Indicates whether or not this is a child or parent request.
 	ChildRequest bool `json:"child_request"`
 	// The consumer Id associated with the request.
@@ -129,6 +131,13 @@ func (o *Log) GetBaseURL() string {
 		return ""
 	}
 	return o.BaseURL
+}
+
+func (o *Log) GetBilledCount() optionalnullable.OptionalNullable[int64] {
+	if o == nil {
+		return nil
+	}
+	return o.BilledCount
 }
 
 func (o *Log) GetChildRequest() bool {
