@@ -71,6 +71,10 @@ export type Log = {
    */
   baseUrl: string;
   /**
+   * Number of calls this request was billed: 1 for the request itself, plus 1 for each additional billed call made on its behalf, such as workflow steps, lookups and pages fetched after the first. Set on Unify and Proxy parent requests only. Null on child requests, on other requests and on requests logged before this field was added.
+   */
+  billedCount?: number | null | undefined;
+  /**
    * Indicates whether or not this is a child or parent request.
    */
   childRequest: boolean;
@@ -202,6 +206,7 @@ export const Log$inboundSchema: z.ZodType<Log, z.ZodTypeDef, unknown> =
     z.object({
       api_style: types.string(),
       base_url: types.string(),
+      billed_count: z.nullable(types.number()).optional(),
       child_request: types.boolean(),
       consumer_id: types.string(),
       duration: types.number(),
@@ -225,6 +230,7 @@ export const Log$inboundSchema: z.ZodType<Log, z.ZodTypeDef, unknown> =
       return remap$(v, {
         "api_style": "apiStyle",
         "base_url": "baseUrl",
+        "billed_count": "billedCount",
         "child_request": "childRequest",
         "consumer_id": "consumerId",
         "error_message": "errorMessage",

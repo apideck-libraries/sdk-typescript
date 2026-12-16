@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 7bffa198-5d29-4efa-9942-d549cc832085
 management:
-  docChecksum: 8fe9955fe521de5cb6625d965247fc06
-  docVersion: 10.109.2
+  docChecksum: d8c30cefb29ac54c8a8757078e6b078e
+  docVersion: 10.111.1
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 0.71.1
-  configChecksum: 40897b1cbc5b4a5bf69f2df4fd8adda8
+  releaseVersion: 0.72.0
+  configChecksum: b9b691d45aa46b0003bb518e30c9f8ee
   repoURL: https://github.com/apideck-libraries/sdk-typescript.git
   installationURL: https://github.com/apideck-libraries/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 4e0b6628-f959-4fe4-b308-13f7f49de868
-  pristine_commit_hash: 8fd2ce040c2cc014c277a9ce52510ff65c2b67f7
-  pristine_tree_hash: 9d0205c70ad4b4e8a18b549eaaf9f2de94c0ac8e
+  generation_id: 8a14d5e6-e76e-41c1-b31a-855434a4f66d
+  pristine_commit_hash: 4f3fe3c7fef3dae218b4b7a84ee310c5c69b6a77
+  pristine_tree_hash: 5bdb26ca47163d9190bc01017f90fe5bd7fcd958
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -2811,8 +2811,8 @@ trackedFiles:
     pristine_git_object: 16621dd2eb4456316d7df0d769f68a6da7f60384
   docs/models/components/getlogsresponse.md:
     id: 37e78f507bea
-    last_write_checksum: sha1:36930102eaa6d3aca23dc5b14af31b487854962e
-    pristine_git_object: 48ca664f47476149c05d2c47d7f6ce7097f13881
+    last_write_checksum: sha1:a7439fef452b08efa03d325a595a9c0d11afba24
+    pristine_git_object: 76145bbcdc63e48ec911363cbcca0d3c7054de1e
   docs/models/components/getmessageresponse.md:
     id: 0be0b7dcaa2f
     last_write_checksum: sha1:e7f230346542aa3273319f47970128943871159a
@@ -3567,8 +3567,8 @@ trackedFiles:
     pristine_git_object: 0b1c3775598190ca8c85646fa16bcc9f5e0e9886
   docs/models/components/log.md:
     id: e1037d748e03
-    last_write_checksum: sha1:7c985c6e55d9059149fc419701083b5f5cdbb61d
-    pristine_git_object: 7e2e228226da6cc7043a5d7633fe16a00176343f
+    last_write_checksum: sha1:8f008cc0f9ebbc276f12318d1ac7e07cc5b594eb
+    pristine_git_object: 31deab693913fbe024ee2f5e3cfce7562aeb36ec
   docs/models/components/logsfilter.md:
     id: f4e8c53a3dd2
     last_write_checksum: sha1:05a4fe5084612d5a20b2247ddbbffeb6c94b3f24
@@ -10203,12 +10203,12 @@ trackedFiles:
     pristine_git_object: 3437dbb549ac891d15af546c72c9d3e8bf45dcde
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:c2267ad743af051467362f1af621a11d4b5af249
-    pristine_git_object: 4e01744fb6fc585fd88835e31264c46f8a74bd73
+    last_write_checksum: sha1:7780ddd508c12bc446d15dd5586d93d97a74bc09
+    pristine_git_object: 3072c7453a1ea9c177ff89f23fd7c6b27ef66775
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:b1a56d1e8a6566658df5fcb166f058f3c0fcb830
-    pristine_git_object: d381b52327883ba70860d56d0deca8e199e40750
+    last_write_checksum: sha1:75b72d70aab5b93adc77d4e2ee65dd72d95ebc4a
+    pristine_git_object: f6f50094c46c3c5dc33ca4fc7ef525940523c28e
   src/__tests__/activities.test.ts:
     id: 65fa859b8f59
     last_write_checksum: sha1:04e5b12f71d6a6aa39dfa26efc143e269e7ef469
@@ -14207,8 +14207,8 @@ trackedFiles:
     pristine_git_object: a7e4223d2b8d76ba78148e794f289b74a28fd804
   src/__tests__/mockserver/internal/sdk/models/components/log.go:
     id: ff501aed8134
-    last_write_checksum: sha1:0f0cf17887a1ca98c2694cdc27bf643484b7c22b
-    pristine_git_object: b5b6975543e9ba895a2f0c66a50357fb63e34d17
+    last_write_checksum: sha1:737e6a766bda62717850dff7818efee0eb971a39
+    pristine_git_object: bfa7bff6add065fd0c6b0f7033156af76faa7478
   src/__tests__/mockserver/internal/sdk/models/components/logsfilter.go:
     id: 22c68ddcc653
     last_write_checksum: sha1:3152c40e08f9a5c08ce7921dca2ddb68290b4c6e
@@ -18367,8 +18367,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:caee7a97a8f09b78b426f233cf61b7446a135180
-    pristine_git_object: 4f551c51a510c1064d1c456caf1e16485bc5e2e0
+    last_write_checksum: sha1:e5b3935eaec44260a5f1da1b4883d9ae845c8507
+    pristine_git_object: 2dc631d7040d2722e79da731f509ab93b0f9ba05
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -20759,8 +20759,8 @@ trackedFiles:
     pristine_git_object: 9f4fe905e414d54ac8a0ebab2dfd150805659bb0
   src/models/components/log.ts:
     id: 7f2e376964e7
-    last_write_checksum: sha1:bd1652110ab6679f508afeab28aae290b099fa9e
-    pristine_git_object: 69ff3f0d20e2bd2915f6b61002a0b939442602e4
+    last_write_checksum: sha1:b3ba600c751079a0978f4ea26c2a064bf0695322
+    pristine_git_object: f902fff20a74445dcd10a8340b604533460cf186
   src/models/components/logsfilter.ts:
     id: b10c331416b5
     last_write_checksum: sha1:bbea82405f20d0e7652d13c142516ffc5159bcb0
@@ -43177,6 +43177,9 @@ generatedTests:
   ats.jobsAdd: "2026-03-11T13:14:11Z"
   ats.jobsUpdate: "2026-03-11T13:14:11Z"
   ats.jobsDelete: "2026-03-11T13:14:11Z"
+releaseNotes: |
+  ## Typescript SDK Changes:
+  * `apideck.vault.logs.list()`:  `response.data[].billedCount` **Added**
 generatedFiles:
   - .gitattributes
   - .npmignore
