@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 7bffa198-5d29-4efa-9942-d549cc832085
 management:
-  docChecksum: 64131d766b3092b89c5f609e906b4488
-  docVersion: 10.112.0
+  docChecksum: edd7b6deb9dbcb40b3f115fe465583c3
+  docVersion: 10.113.3
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.73.0
-  configChecksum: 29797244adf6e41943d9e1a6cc58f5cc
+  releaseVersion: 0.74.0
+  configChecksum: 200ac5ce5db9185a07c9f1465989fe55
   repoURL: https://github.com/apideck-libraries/sdk-typescript.git
   installationURL: https://github.com/apideck-libraries/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 21f4bb48-6d1a-42bc-9df1-4820c16d71c7
-  pristine_commit_hash: 533c56289115193e23b37cfac8932ebfa9861359
-  pristine_tree_hash: 579497151391e1e3f4f0a5dbdce9708c45521ea0
+  generation_id: 7b6f7773-5458-47df-be8f-e3b9f596f49f
+  pristine_commit_hash: 3ea8b823f0009f780ac3ab90878bbbcd9df8fdd9
+  pristine_tree_hash: ffa55ddd8a3578fb1078453d3cdde93d918c0ae2
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -771,8 +771,8 @@ trackedFiles:
     pristine_git_object: 595c82ed76abfa28bd397670388f18e0d2318750
   docs/models/components/billsfilter.md:
     id: d9547573d030
-    last_write_checksum: sha1:ff6332c6d54db1c8dc922acb2da4b11b34310832
-    pristine_git_object: d98ff9156e7c63f31773ee8b384b35f56d21aa62
+    last_write_checksum: sha1:3c39282634fc4179e0a06cd2889ce8ea8ae32605
+    pristine_git_object: 48915f07207f653771a6f85c37d096549e52c915
   docs/models/components/billsfilterstatus.md:
     id: 8719d0140b8c
     last_write_checksum: sha1:801255876a93783e249ee2475dc7b69e74856e66
@@ -5443,8 +5443,8 @@ trackedFiles:
     pristine_git_object: 218b3c25af2300142de87d583a0bb1433fb23aa1
   docs/models/operations/accountingbillsallrequest.md:
     id: 4015f2a41e15
-    last_write_checksum: sha1:12ce7480948e5b72e3fe24247df43558f674476d
-    pristine_git_object: d4d25a3bf312f37ef85aa91506ad5bce4b178464
+    last_write_checksum: sha1:4b6640e9d9b78965de3346f2b3c85c45764a7d4d
+    pristine_git_object: f498e97d013ade4155da0e190bdc1ae50cbc3434
   docs/models/operations/accountingbillsallresponse.md:
     id: 16db4ce3941b
     last_write_checksum: sha1:0bd8258897139e73857095b9fb0b75196cbc1328
@@ -10203,12 +10203,12 @@ trackedFiles:
     pristine_git_object: 3437dbb549ac891d15af546c72c9d3e8bf45dcde
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:4e7ed40144d2c6ce6a0ffadeb5e51b810bddbd6d
-    pristine_git_object: 3ff227e17ff9fbe99496e8c5724c53fea1d833a4
+    last_write_checksum: sha1:3806a457ea69324a248b3ad65fc910520b34fb99
+    pristine_git_object: 3d5f8b4a929a8c970e97af63e159abfc9f6bfd8b
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:2b786658e85dcd5eee04d1c23fd4f7a78f39ad15
-    pristine_git_object: 9d0858c663b1278e7da9bc7614ef5df5fef6c39d
+    last_write_checksum: sha1:1eee51278698ec975bafe83312dac2329b37ef5b
+    pristine_git_object: 4e779a35811779f0807ffdbf586394018a1eddf2
   src/__tests__/activities.test.ts:
     id: 65fa859b8f59
     last_write_checksum: sha1:04e5b12f71d6a6aa39dfa26efc143e269e7ef469
@@ -12211,8 +12211,8 @@ trackedFiles:
     pristine_git_object: 574eddae8b7d94344c41d5fcda6414ccd121cb93
   src/__tests__/mockserver/internal/sdk/models/components/billsfilter.go:
     id: 39413954b7d6
-    last_write_checksum: sha1:fec7b2022a91b394e537ae53f29ef32e9c46cbed
-    pristine_git_object: 62b67f0056538fe133bbc26bb7ca8ce92d3f558b
+    last_write_checksum: sha1:fbc742fa9f843db4788992a5cd8ba33ae1924461
+    pristine_git_object: 18b706c88294e9927ec637b4c5754108e149f278
   src/__tests__/mockserver/internal/sdk/models/components/billssort.go:
     id: 41e23e3eca57
     last_write_checksum: sha1:86089904e203c275d63432830c6f7512bb3db283
@@ -18367,8 +18367,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:e34210e153248c26a01f8ce11f36d9173250a070
-    pristine_git_object: 4e4424abf0c5479f073690ffadc5f7c5cf26f26c
+    last_write_checksum: sha1:408082324f33548980d35292fafe044eba4cdaa5
+    pristine_git_object: 8c32d0dc0ac066a5ea1d2ba93ea22b9834b8f542
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -18763,8 +18763,8 @@ trackedFiles:
     pristine_git_object: 12046da6ad8c1fb69b85c2050cadcf03d6820fef
   src/models/components/billsfilter.ts:
     id: a6a0b6c62381
-    last_write_checksum: sha1:142211de1080ab18c45c7becb0ff47317ebbd1bd
-    pristine_git_object: f91849a1fa12829a7540cc3eb0d32e5a7ef8cedc
+    last_write_checksum: sha1:acb11c7a311b87ee9d8a5b5ae374c042f12f43bd
+    pristine_git_object: ca5d2b0d180719a7f0ef6d73fe21a4c6a8379640
   src/models/components/billssort.ts:
     id: cef4161189a0
     last_write_checksum: sha1:c6de311a58766bac98faf6592aeb9bf76d48a99b
@@ -24460,7 +24460,7 @@ examples:
         query:
           raw: false
           limit: 20
-          filter: {"id_since": "1", "updated_since": "2020-09-30T07:43:32.000Z", "bill_number": "10001", "reference": "PO-9711", "billed_since": "2020-09-30", "due_since": "2020-09-30", "status": "paid"}
+          filter: {"ids": "12345,67890", "id_since": "1", "updated_since": "2020-09-30T07:43:32.000Z", "bill_number": "10001", "reference": "PO-9711", "billed_since": "2020-09-30", "due_since": "2020-09-30", "status": "paid"}
           sort: {"by": "updated_at", "direction": "desc"}
           pass_through: {"search": "San Francisco"}
           fields: "id,updated_at"
@@ -43177,6 +43177,7 @@ generatedTests:
   ats.jobsAdd: "2026-03-11T13:14:11Z"
   ats.jobsUpdate: "2026-03-11T13:14:11Z"
   ats.jobsDelete: "2026-03-11T13:14:11Z"
+releaseNotes: "## Typescript SDK Changes:\n* `apideck.accounting.bills.list()`: \n  *  `request.filter` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - .npmignore
