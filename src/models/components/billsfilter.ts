@@ -23,6 +23,10 @@ export type BillsFilterStatus = OpenEnum<typeof BillsFilterStatus>;
 
 export type BillsFilter = {
   /**
+   * Comma-separated list of bill IDs to filter by (e.g. `12345,67890`). An ID that does not match a bill is left out of the response, without an error. Combines with the other filters: a bill must match all of them.
+   */
+  ids?: string | undefined;
+  /**
    * Return records with a row ID greater than or equal to the given value
    */
   idSince?: string | undefined;
@@ -64,6 +68,7 @@ export const BillsFilterStatus$outboundSchema: z.ZodType<
 
 /** @internal */
 export type BillsFilter$Outbound = {
+  ids?: string | undefined;
   id_since?: string | undefined;
   updated_since?: string | undefined;
   bill_number?: string | undefined;
@@ -81,6 +86,7 @@ export const BillsFilter$outboundSchema: z.ZodType<
   BillsFilter
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
+    ids: z.string().optional(),
     idSince: z.string().optional(),
     updatedSince: z.date().transform(v => v.toISOString()).optional(),
     billNumber: z.string().optional(),
