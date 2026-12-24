@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 7bffa198-5d29-4efa-9942-d549cc832085
 management:
-  docChecksum: edd7b6deb9dbcb40b3f115fe465583c3
-  docVersion: 10.113.3
+  docChecksum: 8b5488f82e280065a81e276f06d3945b
+  docVersion: 10.115.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.74.0
-  configChecksum: 200ac5ce5db9185a07c9f1465989fe55
+  releaseVersion: 0.75.0
+  configChecksum: a4e1e30f23ad790c1197adf267e8f32c
   repoURL: https://github.com/apideck-libraries/sdk-typescript.git
   installationURL: https://github.com/apideck-libraries/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 7b6f7773-5458-47df-be8f-e3b9f596f49f
-  pristine_commit_hash: 3ea8b823f0009f780ac3ab90878bbbcd9df8fdd9
-  pristine_tree_hash: ffa55ddd8a3578fb1078453d3cdde93d918c0ae2
+  generation_id: 328f77a9-1759-40e0-988a-235a8b49b953
+  pristine_commit_hash: 96eaa9c9aa807424754f28e1cdbf5d314f42292c
+  pristine_tree_hash: 77b743f91aaa14d98795f0f8dac595d2b8d9e6d8
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -749,6 +749,34 @@ trackedFiles:
     id: be381f942e51
     last_write_checksum: sha1:e64074eb0cc0db91aaca079f2328b8cea53eef29
     pristine_git_object: 9c32bf6649125a3486df65456a34c265e23d3b64
+  docs/models/components/billpaymentrun.md:
+    id: 4c52f3d241a1
+    last_write_checksum: sha1:42cf3cb24563db3264b03890f02c4b887e1fc740
+    pristine_git_object: ec71d49c837b99d8842df9ed37d60e2f99dd1307
+  docs/models/components/billpaymentruncreateinput.md:
+    id: 8a974e985230
+    last_write_checksum: sha1:d9a0bd50f058ba52080c671ac73ea22327a6a07c
+    pristine_git_object: adaf92e57e4086d6cc8110750db410db91833347
+  docs/models/components/billpaymentruncreateinputbankaccount.md:
+    id: 618eca577bd9
+    last_write_checksum: sha1:e50b7558c9305b56e8dfa45af65c93d81dd01ad1
+    pristine_git_object: 31227793a4bec7df05a8cbb7e49b47ae326cc6d1
+  docs/models/components/billpaymentruncurrency.md:
+    id: 2c7c6fae71ce
+    last_write_checksum: sha1:7c09fa51e977135079a0987aac52c8f12a7127af
+    pristine_git_object: 2d9da5b5178abcb80e1fa3455d85b0fb60056c20
+  docs/models/components/billpaymentrunpayment.md:
+    id: 935656a24e11
+    last_write_checksum: sha1:fc09740652b20da1d12cc3ebe54e4f4af996eaeb
+    pristine_git_object: 7b04e26ff99774fa6f3711bdbc50743bf45e9278
+  docs/models/components/billpaymentrunpaymentcreateinput.md:
+    id: 2e22eac14db9
+    last_write_checksum: sha1:d2cbd704abd53f451de9a0b258b72edc0105f8d1
+    pristine_git_object: 9506bdf328e57e3c27603cf12e7227bcec865a53
+  docs/models/components/billpaymentrunpaymentstatus.md:
+    id: 1cbdaaf3c922
+    last_write_checksum: sha1:179155d942f8a33fd2c4a1af2984bc172fb01bbc
+    pristine_git_object: a55043afebfca3135f3df57a279d82100d3a56c0
   docs/models/components/billpaymenttype.md:
     id: b7e6edccac9e
     last_write_checksum: sha1:2ff0df9335c57593b0a18642cbb63d93670f4403
@@ -1145,6 +1173,10 @@ trackedFiles:
     id: 49a176dd5672
     last_write_checksum: sha1:ed33da8b1247264de0e02e9eef6c7d0c0fbd3a98
     pristine_git_object: 946c9374a2d0989a16c8f858812173b2a84d1780
+  docs/models/components/createbillpaymentrunresponse.md:
+    id: 439773fe3f0d
+    last_write_checksum: sha1:9655c483f525ccaf5b0baff4ab88bea8c986d9c9
+    pristine_git_object: d5147936a4524ef880d4e08b45bad169f776a2bc
   docs/models/components/createbillresponse.md:
     id: 3bf124262354
     last_write_checksum: sha1:5a366adbd54174d7c478e7022a27d7e64eb4efc8
@@ -1641,6 +1673,10 @@ trackedFiles:
     id: a7e0f4cd183e
     last_write_checksum: sha1:db6c05da35f2465e8eda54460ca33f64088bbeaf
     pristine_git_object: 36a70d0267210ce57edcbf83c552c4b241ee41d5
+  docs/models/components/deletebillpaymentrunresponse.md:
+    id: 76df5708b56e
+    last_write_checksum: sha1:77d7de2e485e8317579457fa089d32f9aa263c13
+    pristine_git_object: 0361b5be000cfd34ef153d1a2d488492a6540301
   docs/models/components/deletebillresponse.md:
     id: 134af1c3d104
     last_write_checksum: sha1:eb1d638236d2f988f0de320a6204a199bffc84d9
@@ -2469,6 +2505,14 @@ trackedFiles:
     id: dba0ce3c5775
     last_write_checksum: sha1:e97082766bd8affb9b5d5737018faee70e72ea17
     pristine_git_object: 03c4409db4305d7b396147beb1c4192e077e47c5
+  docs/models/components/getbillpaymentrunresponse.md:
+    id: "405543291113"
+    last_write_checksum: sha1:2792349a690cbef1b53dadf881029eb9044a3b09
+    pristine_git_object: 1eb8dd11bba9dafefae29964f17dfed238ad3b24
+  docs/models/components/getbillpaymentrunsresponse.md:
+    id: 19cf2b669a95
+    last_write_checksum: sha1:d229d3423941ccbcb538a045cab91a6c250ef0f4
+    pristine_git_object: b55757051e39d06de470e17fe51c5cfcf4fca981
   docs/models/components/getbillpaymentsresponse.md:
     id: b4d0dbe6fad3
     last_write_checksum: sha1:d277dd0882607804346acb6807353388f706d892
@@ -5353,6 +5397,54 @@ trackedFiles:
     id: c1ae3e85cd43
     last_write_checksum: sha1:896358ad20ee3d3e02c6a2b753462f5632fd4463
     pristine_git_object: 374fe6ab88946a0976e288c1d4775e049b6eacb8
+  docs/models/operations/accountingbillpaymentrunsaddglobals.md:
+    id: 8828e7c208b5
+    last_write_checksum: sha1:9cf3d31ad3a9607f3fce11b8fc94bc3a15e82cc2
+    pristine_git_object: 9d70bad135061ce9340d659c35c1b8cc08dfb805
+  docs/models/operations/accountingbillpaymentrunsaddrequest.md:
+    id: 7c537cd790c2
+    last_write_checksum: sha1:3e0e4a75cfb4fcd82e4d1150cc200fb41f122451
+    pristine_git_object: ecc713b0c35be093f5decb2a83a35051f45d8417
+  docs/models/operations/accountingbillpaymentrunsaddresponse.md:
+    id: 7a5b74b7dc20
+    last_write_checksum: sha1:fbd19534dea990459a82b563b50749313e5ede8e
+    pristine_git_object: f29a8a0543689a05d8ec0790ba2cdce102990bfe
+  docs/models/operations/accountingbillpaymentrunsallglobals.md:
+    id: 9733ade667c6
+    last_write_checksum: sha1:509a29e395e0bcb1e6d7fffb78815972224b80c1
+    pristine_git_object: 16308794fce6fa5cfe717363d646059842dfc020
+  docs/models/operations/accountingbillpaymentrunsallrequest.md:
+    id: 64cec708065b
+    last_write_checksum: sha1:789ab56ada7fcca600c7101ddab4779c5b96e243
+    pristine_git_object: d8d7857c03eca876f5277c22da122f42da8f441b
+  docs/models/operations/accountingbillpaymentrunsallresponse.md:
+    id: 04d327c5ebed
+    last_write_checksum: sha1:5e68c5ff65627949c88d20c37332f1d57b0d5709
+    pristine_git_object: e596272264e664a6f192bcd0c6c199f46eb8751d
+  docs/models/operations/accountingbillpaymentrunsdeleteglobals.md:
+    id: c7a44f260b8e
+    last_write_checksum: sha1:737e5949bd357cf38b0c1497a985ee25dc27e51e
+    pristine_git_object: 5a22f75a96fcb90aeec12edb4fc6e3eff5e543e9
+  docs/models/operations/accountingbillpaymentrunsdeleterequest.md:
+    id: 783f756f5511
+    last_write_checksum: sha1:06258360600ae0395322bf4dce9dae8e3dffdb87
+    pristine_git_object: 48a668cee0bc6a5e0ffc4f710434c081542b2d79
+  docs/models/operations/accountingbillpaymentrunsdeleteresponse.md:
+    id: 7277cecb4975
+    last_write_checksum: sha1:eaebfa5ae339aa1ca983945221d5be1d9f9dd18f
+    pristine_git_object: bfb5f621c50c3e51e92d25e74d2ae075c86d30b3
+  docs/models/operations/accountingbillpaymentrunsoneglobals.md:
+    id: 6cac7954a3e8
+    last_write_checksum: sha1:03991ee02696c55e2b72da0ce638bde4fc58d609
+    pristine_git_object: 20f172976000c1174486e85bdb59df2a3cbeecb0
+  docs/models/operations/accountingbillpaymentrunsonerequest.md:
+    id: 9a721169946f
+    last_write_checksum: sha1:1414a0781d87b79d4c4d36f38c5b950b56a11c1e
+    pristine_git_object: a943ae275d6f76325a8e58489de7f38934140e0e
+  docs/models/operations/accountingbillpaymentrunsoneresponse.md:
+    id: 56efba93a93f
+    last_write_checksum: sha1:8382d8bc253a63128b807127bb92b27063aaa77d
+    pristine_git_object: d75ec401ff4180bcaf58fd9c5fbfae3fb02407c1
   docs/models/operations/accountingbillpaymentsaddglobals.md:
     id: 4f06088e6adb
     last_write_checksum: sha1:5489f61f09d02f5c06958719b57169845e6e02fd
@@ -9833,10 +9925,14 @@ trackedFiles:
     id: 9f712b3a2216
     last_write_checksum: sha1:994af99d6877cf54b12864779b03d5e0207b5245
     pristine_git_object: f3fe94042328d73a72b53cd6664fffff25813147
+  docs/sdks/billpaymentruns/README.md:
+    id: df8f13f71193
+    last_write_checksum: sha1:1122862ff8f082d047f723e85910dd5c503fd3f5
+    pristine_git_object: ef63cdb3eebc5bbe3d4813c6046659b4c2b947b9
   docs/sdks/billpayments/README.md:
     id: 9436cf9c44bd
-    last_write_checksum: sha1:ea4f5718851737ed1eea7939d5dfde82a66d7b00
-    pristine_git_object: c8b65ed0052d73678387ce0ff4ee9ac9682645a0
+    last_write_checksum: sha1:a88a5cba91eeafb3515e8dfd5e0621828ac8a287
+    pristine_git_object: 3d19bd372851155730e1ce54722c79cc9e8341a0
   docs/sdks/bills/README.md:
     id: 2a9c97966ab7
     last_write_checksum: sha1:9924562848f6bc57df825f4db6f78ab30ccfec5a
@@ -10203,12 +10299,12 @@ trackedFiles:
     pristine_git_object: 3437dbb549ac891d15af546c72c9d3e8bf45dcde
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:3806a457ea69324a248b3ad65fc910520b34fb99
-    pristine_git_object: 3d5f8b4a929a8c970e97af63e159abfc9f6bfd8b
+    last_write_checksum: sha1:d3d3a9a169a157f63414542b0de2561e5712b961
+    pristine_git_object: 5a2d85dc8a329307a4fcef77ea27158343fbf9d7
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:1eee51278698ec975bafe83312dac2329b37ef5b
-    pristine_git_object: 4e779a35811779f0807ffdbf586394018a1eddf2
+    last_write_checksum: sha1:da3bd444b704af8b357bc709ba60e3b30d533a78
+    pristine_git_object: a6d9e4e9d33cdd175fe26014a36a827b401a854e
   src/__tests__/activities.test.ts:
     id: 65fa859b8f59
     last_write_checksum: sha1:04e5b12f71d6a6aa39dfa26efc143e269e7ef469
@@ -12205,6 +12301,14 @@ trackedFiles:
     id: 43ca6d648d00
     last_write_checksum: sha1:db6fc8548ff453c6797650d3b6a4b2f2c8994c8c
     pristine_git_object: 9c1a434cd9c766de085de0b5bcc883e387c39c2a
+  src/__tests__/mockserver/internal/sdk/models/components/billpaymentrun.go:
+    id: 98254a17c00e
+    last_write_checksum: sha1:4fc4bf736e140bdf852925613af5d45e0bdcc018
+    pristine_git_object: a5a212d77e726e21615bc1e89adaf6e3358392b2
+  src/__tests__/mockserver/internal/sdk/models/components/billpaymentruncreateinput.go:
+    id: 82b0ee99c274
+    last_write_checksum: sha1:13332736326d0f922467e5c347adf93c2b38f649
+    pristine_git_object: 5f3d9d9203d0690ef36ef288f09c96bf5862365b
   src/__tests__/mockserver/internal/sdk/models/components/billpaymentupdateinput.go:
     id: a6af0e2eb84f
     last_write_checksum: sha1:d9d69bd7680eba1a77c539f459e01ac518a41008
@@ -12441,6 +12545,10 @@ trackedFiles:
     id: 01ec1fca9127
     last_write_checksum: sha1:506ffde83d9413727f5f08760b7ed9fe3084605d
     pristine_git_object: b0fc6849169b2a559b300436d7f0bc6c61277d41
+  src/__tests__/mockserver/internal/sdk/models/components/createbillpaymentrunresponse.go:
+    id: d83273aedf85
+    last_write_checksum: sha1:211db593bd6ac4d6874469096aeeb4d1dfb1ce9e
+    pristine_git_object: 7d7fc848148bf6eaecbedd2ecc7e9fc8a4e7d124
   src/__tests__/mockserver/internal/sdk/models/components/createbillresponse.go:
     id: 01a4a5a4d14b
     last_write_checksum: sha1:6ec45654651e5e2435c1e0309ec6db01520a7772
@@ -12801,6 +12909,10 @@ trackedFiles:
     id: f19ee6fb835e
     last_write_checksum: sha1:6cf4bc7f07526b99aa88399befc8d4ac32dc897e
     pristine_git_object: 92e7c015df9789fe8ace2c5b5f9e7f9bce1c3c82
+  src/__tests__/mockserver/internal/sdk/models/components/deletebillpaymentrunresponse.go:
+    id: 24ad3727ea21
+    last_write_checksum: sha1:f8783bfffbf91bc6fdba2c0f381ebdf52e22acee
+    pristine_git_object: 7dba791586d0a5404211b23f9be21d91bd87335a
   src/__tests__/mockserver/internal/sdk/models/components/deletebillresponse.go:
     id: 04ff3e48d605
     last_write_checksum: sha1:0348f51c307585e6dabac2b8d1c72174d5987b36
@@ -13357,6 +13469,14 @@ trackedFiles:
     id: 4caaf0bc4901
     last_write_checksum: sha1:e9797b76daea787e6ebfdeefadf4abf43ec33924
     pristine_git_object: 697eee483f381ffde47ae430dfad7f1a8ac96db4
+  src/__tests__/mockserver/internal/sdk/models/components/getbillpaymentrunresponse.go:
+    id: 8d7cff467c63
+    last_write_checksum: sha1:ef1ed6de0a2c915f9b418225d682d1b7568d1271
+    pristine_git_object: 657dbbfe3dfca178968ef57bbdd7c1909ba1c4bb
+  src/__tests__/mockserver/internal/sdk/models/components/getbillpaymentrunsresponse.go:
+    id: 034b8778ad84
+    last_write_checksum: sha1:0ca9130cc1a44bbc9ba90f5603301bb877a5de55
+    pristine_git_object: e52e5865549d10abdab7e3413ccea7e447ff79f3
   src/__tests__/mockserver/internal/sdk/models/components/getbillpaymentsresponse.go:
     id: 78023fb0d6d3
     last_write_checksum: sha1:16aaecb5984c79f5d2f24e053ed2218f88bf211e
@@ -15093,6 +15213,22 @@ trackedFiles:
     id: f34ddceaf817
     last_write_checksum: sha1:adddd0191272a12d994219c1764b566c4ec70a80
     pristine_git_object: 5095d6a39288c2a7df84648dd77b3d58eed5541c
+  src/__tests__/mockserver/internal/sdk/models/operations/accountingbillpaymentrunsadd.go:
+    id: 64d46f0aeafc
+    last_write_checksum: sha1:2c269492ebef23cbb81c0eb671eaa432731d9b9f
+    pristine_git_object: 50d45a6154ccf4a22bc8aae23e26726bfa924325
+  src/__tests__/mockserver/internal/sdk/models/operations/accountingbillpaymentrunsall.go:
+    id: 3e86f762c766
+    last_write_checksum: sha1:033bfccedf606b5af6deab3d87888f52d4f5292b
+    pristine_git_object: cca0a1dc3035132bb31513a96aedc16d73126871
+  src/__tests__/mockserver/internal/sdk/models/operations/accountingbillpaymentrunsdelete.go:
+    id: 26312b51c7a0
+    last_write_checksum: sha1:c3c1f8a3bb559fac4865aa6745157ea198140cb5
+    pristine_git_object: 58ec787c5842651267f2049e31991f04e82ff5c3
+  src/__tests__/mockserver/internal/sdk/models/operations/accountingbillpaymentrunsone.go:
+    id: e4d3fa24b633
+    last_write_checksum: sha1:6926cfd572b361680085d662cfb3cdd6e9486786
+    pristine_git_object: b3b7f655adf91927c4b448b2c5f5fc9f519dc262
   src/__tests__/mockserver/internal/sdk/models/operations/accountingbillpaymentsadd.go:
     id: 5c34bb8380d3
     last_write_checksum: sha1:ffb913b7f3787b8e1afe0a1063f48ff4f27deeea
@@ -16889,14 +17025,30 @@ trackedFiles:
     id: 6e43b6906347
     last_write_checksum: sha1:d6e22be66e61ff94c220531f8b21ba27cc6ee93f
     pristine_git_object: 09b8c3367da75395ad96e52e1a73698296c55298
+  src/funcs/accountingBillPaymentRunsCreate.ts:
+    id: 565cbbb35343
+    last_write_checksum: sha1:5c3afad793dd3c24b2a14789262f5fcb1c0b8c21
+    pristine_git_object: 2a80714aef771e762dd7d2fa39a567a710f67dd4
+  src/funcs/accountingBillPaymentRunsDelete.ts:
+    id: e37d799b7148
+    last_write_checksum: sha1:16dee1a71e2d285b9da2059de360c87d10532daf
+    pristine_git_object: d46906bdf5f8ba74cc011a2f956790896c92b2a0
+  src/funcs/accountingBillPaymentRunsGet.ts:
+    id: f6e84ffb6393
+    last_write_checksum: sha1:452fa6930762bb5eea4e2af7ac18ac12567b5c90
+    pristine_git_object: d090e4709371f743fc49a23e0231cfd68081a6c8
+  src/funcs/accountingBillPaymentRunsList.ts:
+    id: 635f8a5f5f56
+    last_write_checksum: sha1:28211fe9c30852bb3f2fe33e2f84a933d55e0915
+    pristine_git_object: 5e6e24709dbc812c04fcd11a461ad357cd4e48f9
   src/funcs/accountingBillPaymentsCreate.ts:
     id: 968bebfb4a5f
     last_write_checksum: sha1:9e2595b0c09fc42337f4bd82bcfd57783a879e9d
     pristine_git_object: 16aabd5fa5e9d678e92e3793c94ea8716a900cc4
   src/funcs/accountingBillPaymentsCreateBatch.ts:
     id: c796caf528d6
-    last_write_checksum: sha1:1963b41da1a47c4ae022ccb7096b36ffeefdc799
-    pristine_git_object: 4f7bea06a0a934b1d2fd989983a4a0a771de20d4
+    last_write_checksum: sha1:2438c453ad4543b2214ad0946c1e0d107a3cd9c6
+    pristine_git_object: 53921fc9cad2c5bbd51cf3320f252d085e07660e
   src/funcs/accountingBillPaymentsDelete.ts:
     id: ab5d63982a45
     last_write_checksum: sha1:e85307929c12de4faf82b956f5e36b3840f6d4ca
@@ -18367,8 +18519,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:408082324f33548980d35292fafe044eba4cdaa5
-    pristine_git_object: 8c32d0dc0ac066a5ea1d2ba93ea22b9834b8f542
+    last_write_checksum: sha1:44bda4e0bdb7dd8c32f32a4cb356c31e8abb318c
+    pristine_git_object: 3cb63692a76510d8bb101f916690db3e94510c9e
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -18757,6 +18909,14 @@ trackedFiles:
     id: 2ed51183b0c7
     last_write_checksum: sha1:d1893e00fc17f5ea3d277676a048eff86466249b
     pristine_git_object: fc444712a12b374fa44d3d83f6bf36d268fa6035
+  src/models/components/billpaymentrun.ts:
+    id: 036b981debbb
+    last_write_checksum: sha1:5de57c5b7234e9d9af58431712d053b13880eeb1
+    pristine_git_object: 95ed1eb47c7fab34029b253776fd10d6c5a09196
+  src/models/components/billpaymentruncreateinput.ts:
+    id: 08a9c54325ce
+    last_write_checksum: sha1:b9d8518a7d570fcffe1bb02554715a84d5d51d44
+    pristine_git_object: 350e7a4a93422d93a6e921b9524e371655073355
   src/models/components/billpaymentupdateinput.ts:
     id: cddb668b6014
     last_write_checksum: sha1:5c621fd516b96de5699035fad376f0892c55175c
@@ -18989,6 +19149,10 @@ trackedFiles:
     id: 29c022e0a3dd
     last_write_checksum: sha1:34f834eb1837bbee951899d18cadff162303112d
     pristine_git_object: bb326205565a0ad6a252a29a5a6d9456c9c9efb7
+  src/models/components/createbillpaymentrunresponse.ts:
+    id: dcc699841c75
+    last_write_checksum: sha1:7c9308912c5486d796402ba2b4901513852c713c
+    pristine_git_object: df6532d1b4003d19cb35bfb8cf3ddbe84f5ac38b
   src/models/components/createbillresponse.ts:
     id: a9065bb2c9eb
     last_write_checksum: sha1:419054679abffeb8066ddc5173020cf97fe4d732
@@ -19349,6 +19513,10 @@ trackedFiles:
     id: 97815a72b179
     last_write_checksum: sha1:28995ca68eacc4e6c7d43f9ede990b16ff19bdc1
     pristine_git_object: c65e36ed80ce631ba9ea57fd827a4c5749ce946d
+  src/models/components/deletebillpaymentrunresponse.ts:
+    id: 1b077b2337f5
+    last_write_checksum: sha1:0aad1363c7618b9d6fc161266135404a7431f0a7
+    pristine_git_object: e009c9d24e0f3dab859cebefbba3e733bb90b684
   src/models/components/deletebillresponse.ts:
     id: 65880ad96daa
     last_write_checksum: sha1:fda10d1e01a40081d2cae1dbe2084a372ea803c5
@@ -19905,6 +20073,14 @@ trackedFiles:
     id: 414f765fa80f
     last_write_checksum: sha1:1047b86eb65b05bc9c26eff15cb1422607d62e4f
     pristine_git_object: e8c54618c8a2fd8ca4615a4448009d7e724ee733
+  src/models/components/getbillpaymentrunresponse.ts:
+    id: 5ddcdeae11a1
+    last_write_checksum: sha1:20a321d7347247a8b247ee611e3375c644b82e62
+    pristine_git_object: 8f7f28ea79ac35687d782e5bfccf5d0c5b09fa2d
+  src/models/components/getbillpaymentrunsresponse.ts:
+    id: 95c7185b8079
+    last_write_checksum: sha1:f8f5de20469b4a4c8b239b982d23b9adcdb6a4ae
+    pristine_git_object: 0492d773e448385b13c0e729c560d8985edf4720
   src/models/components/getbillpaymentsresponse.ts:
     id: 57512510a934
     last_write_checksum: sha1:968785edd1ffe190c63452a0016ca890bae012bf
@@ -20503,8 +20679,8 @@ trackedFiles:
     pristine_git_object: 5932255784995fe1048907622593ec56a178a59e
   src/models/components/index.ts:
     id: 0aa842dce54d
-    last_write_checksum: sha1:d3d3b53cc133476957f2c310bf9f0c8515ac7dbb
-    pristine_git_object: 65d74c82c70fad37fb9153154b35a556476acc49
+    last_write_checksum: sha1:0635a4800af400670fee02855b08cc04953aa0d0
+    pristine_git_object: e8ca9eb7312f232b3b688c93e07b70fb921e264c
   src/models/components/integrationstate.ts:
     id: 8bf93ce382c4
     last_write_checksum: sha1:9d7ad15195c35e62affa1f547ec0975b1bd09324
@@ -21681,6 +21857,22 @@ trackedFiles:
     id: 2196342f14a5
     last_write_checksum: sha1:865da9e0bc57165165fb1588e16750e7f1bafe74
     pristine_git_object: bbd6cf993a57c2d83910d391380c09349355e76b
+  src/models/operations/accountingbillpaymentrunsadd.ts:
+    id: be6316b1748d
+    last_write_checksum: sha1:5522020c3efb656414374e200894d9f27d0cbb42
+    pristine_git_object: db504d51092b0a08b73bb2c95388f1ce21eaac08
+  src/models/operations/accountingbillpaymentrunsall.ts:
+    id: adc66fbec037
+    last_write_checksum: sha1:5c393cadd9f7e40cb57ab6016eb37a9b4278216d
+    pristine_git_object: 3856a5f9824d0c5590ba612f0a3fb3b307707ca8
+  src/models/operations/accountingbillpaymentrunsdelete.ts:
+    id: cc5c95de0ae2
+    last_write_checksum: sha1:dc36ae2785e45ca2d36bed2422ddfe6331cdc426
+    pristine_git_object: 82a41c73e0c0128af9f894295eda86316fd6bbb4
+  src/models/operations/accountingbillpaymentrunsone.ts:
+    id: b1e041533970
+    last_write_checksum: sha1:f6f06b475be79a1e3019cdffe55c0b1adbffa386
+    pristine_git_object: 45ba1c5e85b6dee8a787dcb064d7944fd0cf3f85
   src/models/operations/accountingbillpaymentsadd.ts:
     id: a1345cc41e62
     last_write_checksum: sha1:8d9d876e68e98f5d69266a71b93fc62a3f84908f
@@ -22895,8 +23087,8 @@ trackedFiles:
     pristine_git_object: e72bc2c15c103607318de0a9cd5da76ffba58fc7
   src/models/operations/index.ts:
     id: 0d9ffaf774d2
-    last_write_checksum: sha1:e792da056400366aab7365c1399b00462ab3082a
-    pristine_git_object: de6584335a42382321c4f389b7bf48f59fa589e1
+    last_write_checksum: sha1:b69d4e732a2578f735600137d9aa472bac7eca78
+    pristine_git_object: 21bda9c631e3aa04c2f0da6050c30be530077e8e
   src/models/operations/issuetrackingcollectionsall.ts:
     id: 983c9105664d
     last_write_checksum: sha1:845ee6883a08c054a54526b9f95dc3d7513d77d0
@@ -23147,12 +23339,12 @@ trackedFiles:
     pristine_git_object: a2a4d02918e8770796e5fc1649aa26a45789ff05
   src/sdk/accounting.lazy.ts:
     id: cfdad301aa1b
-    last_write_checksum: sha1:bb352ec3fd9e65fa0463b02780c8c1e012261576
-    pristine_git_object: a1f09178ef26597f70cd46adebd8f30188b95ee4
+    last_write_checksum: sha1:87e8ef70c990bdc7dfdb04a7a71d74f2712184a8
+    pristine_git_object: 489bfce3f47b8c10a5a23e1ce0313b8aa05f3fbb
   src/sdk/accounting.ts:
     id: e0128a734bc9
-    last_write_checksum: sha1:89cdc646fc9839b52824b83dfcd3ce83118235f1
-    pristine_git_object: c12790837b52d79eaff7e3bcf58f2a3a93d05f7e
+    last_write_checksum: sha1:c5a4d1edcb47ed03e93f3b6bfe95594bc2331f4c
+    pristine_git_object: 582136ad95c3e01d022ed768b366858a934693bb
   src/sdk/activities.lazy.ts:
     id: 805c1a5402c8
     last_write_checksum: sha1:a424cb49c4390827d49b09c7ab6d020e229bd336
@@ -23313,14 +23505,22 @@ trackedFiles:
     id: 5fe2245a4b06
     last_write_checksum: sha1:97ff8be7dd200aa95768130f1556b1458b680cde
     pristine_git_object: 6fd3d99a3b04091b992696b65a29cd273d27a75c
+  src/sdk/billpaymentruns.lazy.ts:
+    id: 598df0110864
+    last_write_checksum: sha1:113e2379b00a78e5ab701fea13a9158e92a9031f
+    pristine_git_object: 5715e785df6a7c115d22c8b56c7cd0b474f50fbc
+  src/sdk/billpaymentruns.ts:
+    id: 8524c3c9e96d
+    last_write_checksum: sha1:7f06bdcd9809277e6776d0e6bfc8ba83f6a0ff51
+    pristine_git_object: aad6aeab19551e4f84800cfc4161ec9799d95164
   src/sdk/billpayments.lazy.ts:
     id: 23d1e0458718
-    last_write_checksum: sha1:93a00e07360ead42f70529ae3a079f853c4b41fd
-    pristine_git_object: 664e77fd8a8d436a0ff72c471bd27eebfb9a90a4
+    last_write_checksum: sha1:fb5f08e4fc6b16099bf5d7ae3f5bd2daad78235a
+    pristine_git_object: 0004b592b82fa75c1dab52df7ef130960d6008fb
   src/sdk/billpayments.ts:
     id: fbe6fff8f39d
-    last_write_checksum: sha1:9f841f1793741b6b7be3dce164cf442f8f217334
-    pristine_git_object: 611d7108c04d18ca7ddd84f6c0af5ffada4b4a49
+    last_write_checksum: sha1:f05500b3783e2f3cf6e8b223fe4887521338b65b
+    pristine_git_object: 2c61dffaafd08d7552f622524b7af8436a0badf4
   src/sdk/bills.lazy.ts:
     id: 83056499ddd8
     last_write_checksum: sha1:4341835988279342dfe99d7a4b0920a3c345ec30
@@ -42844,6 +43044,124 @@ examples:
           application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
         default:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.billPaymentRunsAll:
+    speakeasy-default-accounting-bill-payment-runs-all:
+      parameters:
+        query:
+          raw: false
+          limit: 20
+          pass_through: {"search": "San Francisco"}
+          fields: "id,updated_at"
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+          x-apideck-company-id: "12345"
+      responses:
+        "200":
+          application/json: {"status_code": 200, "status": "OK", "service": "xero", "resource": "BillPaymentRuns", "operation": "all", "data": [{"id": "12345", "account": {"id": "123456", "name": "Bank account", "nominal_code": "N091", "code": "453", "parent_id": "123456", "display_id": "123456"}, "transaction_date": "2021-05-01T12:00:00.000Z", "total_amount": 149.5, "currency": "USD", "reference": "123456", "status": "authorised", "reconciled": true, "payments": [{"id": "123456", "bill_id": "53a7ab6e-2f1c-4bd2-9d0a-4a6f0f3c2b11", "amount": 49.99}], "updated_at": "2020-09-30T07:43:32.000Z", "pass_through": [{"service_id": "<id>", "extend_paths": [{"path": "$.nested.property", "value": {"TaxClassificationRef": {"value": "EUC-99990201-V1-00020000"}}}]}]}], "meta": {"items_on_page": 50, "cursors": {"previous": "em9oby1jcm06OnBhZ2U6OjE=", "current": "em9oby1jcm06OnBhZ2U6OjI=", "next": "em9oby1jcm06OnBhZ2U6OjM="}, "total_count": 1, "warnings": [{"type": "downstream_request_failed", "status_code": 429, "operation": "getManager"}]}, "links": {"previous": "https://unify.apideck.com/crm/companies?cursor=em9oby1jcm06OnBhZ2U6OjE%3D", "current": "https://unify.apideck.com/crm/companies", "next": "https://unify.apideck.com/crm/companies?cursor=em9oby1jcm06OnBhZ2U6OjM"}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.billPaymentRunsAdd:
+    speakeasy-default-accounting-bill-payment-runs-add:
+      parameters:
+        query:
+          raw: false
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+          x-apideck-company-id: "12345"
+      requestBody:
+        application/json: {"account": {"id": "123456"}, "transaction_date": "2021-05-01T12:00:00.000Z", "reference": "123456", "payments": [{"bill_id": "53a7ab6e-2f1c-4bd2-9d0a-4a6f0f3c2b11", "amount": 49.99}], "pass_through": [{"service_id": "<id>", "extend_paths": [{"path": "$.nested.property", "value": {"TaxClassificationRef": {"value": "EUC-99990201-V1-00020000"}}}]}]}
+      responses:
+        "201":
+          application/json: {"status_code": 201, "status": "Created", "service": "xero", "resource": "BillPaymentRuns", "operation": "add", "data": {"id": "12345"}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.billPaymentRunsOne:
+    speakeasy-default-accounting-bill-payment-runs-one:
+      parameters:
+        path:
+          id: "<id>"
+        query:
+          raw: false
+          fields: "id,updated_at"
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+          x-apideck-company-id: "12345"
+      responses:
+        "200":
+          application/json: {"status_code": 200, "status": "OK", "service": "xero", "resource": "BillPaymentRuns", "operation": "one", "data": {"id": "12345", "account": {"id": "123456", "name": "Bank account", "nominal_code": "N091", "code": "453", "parent_id": "123456", "display_id": "123456"}, "transaction_date": "2021-05-01T12:00:00.000Z", "total_amount": 149.5, "currency": "USD", "reference": "123456", "status": "authorised", "reconciled": true, "payments": [{"id": "123456", "bill_id": "53a7ab6e-2f1c-4bd2-9d0a-4a6f0f3c2b11", "amount": 49.99}], "updated_at": "2020-09-30T07:43:32.000Z", "pass_through": [{"service_id": "<id>", "extend_paths": [{"path": "$.nested.property", "value": {"TaxClassificationRef": {"value": "EUC-99990201-V1-00020000"}}}]}]}, "meta": {"items_on_page": 50, "cursors": {"previous": "em9oby1jcm06OnBhZ2U6OjE=", "current": "em9oby1jcm06OnBhZ2U6OjI=", "next": "em9oby1jcm06OnBhZ2U6OjM="}, "total_count": 1, "warnings": [{"type": "downstream_request_failed", "status_code": 429, "operation": "getManager"}]}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+  accounting.billPaymentRunsDelete:
+    speakeasy-default-accounting-bill-payment-runs-delete:
+      parameters:
+        path:
+          id: "<id>"
+        query:
+          raw: false
+        header:
+          x-apideck-consumer-id: "test-consumer"
+          x-apideck-app-id: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX"
+          x-apideck-service-id: "salesforce"
+          x-apideck-company-id: "12345"
+      responses:
+        "200":
+          application/json: {"status_code": 200, "status": "OK", "service": "xero", "resource": "BillPaymentRuns", "operation": "delete", "data": {"id": "12345"}}
+        "400":
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestValidationError", "message": "Invalid Params", "detail": "Missing property foobar", "ref": "https://developers.apideck.com/errors#requestvalidationerror", "downstream_errors": [{"message": "Account code '100' has been archived or deleted", "detail": "Each line item must reference a valid account", "code": "VALIDATION_ERROR"}]}
+        "401":
+          application/json: {"status_code": 401, "error": "Unauthorized", "type_name": "UnauthorizedError", "message": "Unauthorized Request", "detail": "Missing authentication", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
+        "402":
+          application/json: {"status_code": 402, "error": "Payment Required", "type_name": "RequestLimitError", "message": "Request Limit Reached", "detail": "You have reached your limit of 2000", "ref": "https://developers.apideck.com/errors#requestlimiterror"}
+        "404":
+          application/json: {"status_code": 404, "error": "Not Found", "type_name": "EntityNotFoundError", "message": "Unknown Widget", "detail": "Could not find widget with id: '123'", "ref": "https://developers.apideck.com/errors#entitynotfounderror"}
+        "405":
+          application/json: {"status_code": 405, "error": "Method Not Allowed", "type_name": "ConnectorOperationUnsupportedError", "message": "Connector Operation Unsupported Error", "detail": {"context": "Myob does not currently support creditNotesDelete.", "error": "MYOB has no direct credit note deletion endpoint. Delete a credit note by deleting the underlying invoice via the invoices endpoint."}, "ref": "https://developers.apideck.com/errors#connectoroperationunsupportederror"}
+        "422":
+          application/json: {"status_code": 422, "error": "Unprocessable Entity", "type_name": "InvalidStateError", "message": "Invalid State", "detail": "Unprocessable request, please verify your request headers and body.", "ref": "https://developers.apideck.com/errors#invalidstateerror"}
+        default:
+          application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests:
   accounting.taxRatesAll: "2025-04-22T11:14:40+01:00"
@@ -43177,7 +43495,12 @@ generatedTests:
   ats.jobsAdd: "2026-03-11T13:14:11Z"
   ats.jobsUpdate: "2026-03-11T13:14:11Z"
   ats.jobsDelete: "2026-03-11T13:14:11Z"
-releaseNotes: "## Typescript SDK Changes:\n* `apideck.accounting.bills.list()`: \n  *  `request.filter` **Changed**\n"
+releaseNotes: |
+  ## Typescript SDK Changes:
+  * `apideck.accounting.billPaymentRuns.list()`: **Added**
+  * `apideck.accounting.billPaymentRuns.create()`: **Added**
+  * `apideck.accounting.billPaymentRuns.get()`: **Added**
+  * `apideck.accounting.billPaymentRuns.delete()`: **Added**
 generatedFiles:
   - .gitattributes
   - .npmignore

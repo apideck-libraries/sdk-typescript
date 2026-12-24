@@ -11,6 +11,7 @@ import { BankAccounts } from "./bankaccounts.lazy.js";
 import { BankFeedAccounts } from "./bankfeedaccounts.lazy.js";
 import { BankFeedStatements } from "./bankfeedstatements.lazy.js";
 import { BillCreditNotes } from "./billcreditnotes.lazy.js";
+import { BillPaymentRuns } from "./billpaymentruns.lazy.js";
 import { BillPayments } from "./billpayments.lazy.js";
 import { Bills } from "./bills.lazy.js";
 import { Categories } from "./categories.lazy.js";
@@ -199,6 +200,11 @@ export class Accounting extends ClientSDK {
   private _billPayments?: BillPayments;
   get billPayments(): BillPayments {
     return (this._billPayments ??= new BillPayments(this._options));
+  }
+
+  private _billPaymentRuns?: BillPaymentRuns;
+  get billPaymentRuns(): BillPaymentRuns {
+    return (this._billPaymentRuns ??= new BillPaymentRuns(this._options));
   }
 
   private _expenses?: Expenses;

@@ -11,6 +11,7 @@ import { BankAccounts } from "./bankaccounts.js";
 import { BankFeedAccounts } from "./bankfeedaccounts.js";
 import { BankFeedStatements } from "./bankfeedstatements.js";
 import { BillCreditNotes } from "./billcreditnotes.js";
+import { BillPaymentRuns } from "./billpaymentruns.js";
 import { BillPayments } from "./billpayments.js";
 import { Bills } from "./bills.js";
 import { Categories } from "./categories.js";
@@ -199,6 +200,11 @@ export class Accounting extends ClientSDK {
   private _billPayments?: BillPayments;
   get billPayments(): BillPayments {
     return (this._billPayments ??= new BillPayments(this._options));
+  }
+
+  private _billPaymentRuns?: BillPaymentRuns;
+  get billPaymentRuns(): BillPaymentRuns {
+    return (this._billPaymentRuns ??= new BillPaymentRuns(this._options));
   }
 
   private _expenses?: Expenses;
