@@ -197,6 +197,13 @@ run();
 * [delete](docs/sdks/billcreditnotes/README.md#delete) - Delete Bill Credit Note
 * [createBatch](docs/sdks/billcreditnotes/README.md#createbatch) - Create Bill Credit Notes in batch
 
+### [Accounting.BillPaymentRuns](docs/sdks/billpaymentruns/README.md)
+
+* [list](docs/sdks/billpaymentruns/README.md#list) - List Bill Payment Runs
+* [create](docs/sdks/billpaymentruns/README.md#create) - Create Bill Payment Run
+* [get](docs/sdks/billpaymentruns/README.md#get) - Get Bill Payment Run
+* [delete](docs/sdks/billpaymentruns/README.md#delete) - Delete Bill Payment Run
+
 ### [Accounting.BillPayments](docs/sdks/billpayments/README.md)
 
 * [list](docs/sdks/billpayments/README.md#list) - List Bill Payments
@@ -899,6 +906,10 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`accountingBillCreditNotesGet`](docs/sdks/billcreditnotes/README.md#get) - Get Bill Credit Note
 - [`accountingBillCreditNotesList`](docs/sdks/billcreditnotes/README.md#list) - List Bill Credit Notes
 - [`accountingBillCreditNotesUpdate`](docs/sdks/billcreditnotes/README.md#update) - Update Bill Credit Note
+- [`accountingBillPaymentRunsCreate`](docs/sdks/billpaymentruns/README.md#create) - Create Bill Payment Run
+- [`accountingBillPaymentRunsDelete`](docs/sdks/billpaymentruns/README.md#delete) - Delete Bill Payment Run
+- [`accountingBillPaymentRunsGet`](docs/sdks/billpaymentruns/README.md#get) - Get Bill Payment Run
+- [`accountingBillPaymentRunsList`](docs/sdks/billpaymentruns/README.md#list) - List Bill Payment Runs
 - [`accountingBillPaymentsCreate`](docs/sdks/billpayments/README.md#create) - Create Bill Payment
 - [`accountingBillPaymentsCreateBatch`](docs/sdks/billpayments/README.md#createbatch) - Create Bill Payments in batch
 - [`accountingBillPaymentsDelete`](docs/sdks/billpayments/README.md#delete) - Delete Bill Payment
@@ -1547,8 +1558,8 @@ run();
 
 
 **Inherit from [`ApideckError`](./src/models/errors/apideckerror.ts)**:
-* [`Unauthorized`](./src/models/errors/unauthorized.ts): Unauthorized. Status code `401`. Applicable to 6 of 393 methods.*
-* [`ConflictResponse`](./src/models/errors/conflictresponse.ts): Conflict — a connection already exists for the target connector. Status code `409`. Applicable to 3 of 393 methods.*
+* [`Unauthorized`](./src/models/errors/unauthorized.ts): Unauthorized. Status code `401`. Applicable to 6 of 397 methods.*
+* [`ConflictResponse`](./src/models/errors/conflictresponse.ts): Conflict — a connection already exists for the target connector. Status code `409`. Applicable to 3 of 397 methods.*
 * [`ResponseValidationError`](./src/models/errors/responsevalidationerror.ts): Type mismatch between the data returned from the server and the structure expected by the SDK. See `error.rawValue` for the raw value and `error.pretty()` for a nicely formatted multi-line string.
 
 </details>
