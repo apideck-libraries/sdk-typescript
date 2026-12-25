@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 7bffa198-5d29-4efa-9942-d549cc832085
 management:
-  docChecksum: 1dd5d32df04d080437d139b4a00261d4
-  docVersion: 10.115.0
+  docChecksum: 87b0b035675f134613a5fb825bbeda7c
+  docVersion: 10.115.1
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.75.1
-  configChecksum: ab10b8520113068b07ac6a869381b6b3
+  releaseVersion: 0.75.2
+  configChecksum: aba397aa769c0a587b618f5a05e90321
   repoURL: https://github.com/apideck-libraries/sdk-typescript.git
   installationURL: https://github.com/apideck-libraries/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: d1b86ac6-5b21-4316-8e2c-08b4fcdda4d8
-  pristine_commit_hash: 83ffc3fc7fd967ebf5918a5a3d612d40491f49cf
-  pristine_tree_hash: 45f8606c33df071595d31170974f9441e66ef9b3
+  generation_id: 8cb79db2-221d-4b5f-a0eb-bcb55ccdd153
+  pristine_commit_hash: 42ae0f27e4365e5d9728edeecf146f602000519b
+  pristine_tree_hash: 00b87916761da9f9e26ee4b963967146c31535c0
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -10299,12 +10299,12 @@ trackedFiles:
     pristine_git_object: 3437dbb549ac891d15af546c72c9d3e8bf45dcde
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:a1d02a6d0746c3347ade184cbfb1f6bdfdf48545
-    pristine_git_object: 5af9626078d2d61b817fbead58885899bdbd3d67
+    last_write_checksum: sha1:9b85b89a5fba19ed426389c761ea9a4ab0a929e1
+    pristine_git_object: 7f19704814db479ec7e54c34491fe1ea24166c1a
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:25160530998ce02225495f02aedb243328bc6722
-    pristine_git_object: 2e23c309077eab28846e90d8b033a01eabe9d302
+    last_write_checksum: sha1:4b138e54c9dac3d4a6b06dd790e4cc3a5df87dbc
+    pristine_git_object: a17ce7fc03f9847407fd3b0d9564a9a6f879b9b4
   src/__tests__/activities.test.ts:
     id: 65fa859b8f59
     last_write_checksum: sha1:04e5b12f71d6a6aa39dfa26efc143e269e7ef469
@@ -18519,8 +18519,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:d80c55569f2904c68e200ab130dd72e87a2f1e72
-    pristine_git_object: 64f009820d778818131c674f56322b4c358540ac
+    last_write_checksum: sha1:b31e3757641658ead1207a473fc6561ea2c86efc
+    pristine_git_object: 51ccab35415aab644c37c94bbb85850550754d99
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
