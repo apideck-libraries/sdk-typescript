@@ -79,7 +79,7 @@ export function serverURLFromOptions(options: SDKOptions): URL | null {
 export const SDK_METADATA = {
   language: "typescript",
   openapiDocVersion: "10.115.0",
-  sdkVersion: "0.75.0",
+  sdkVersion: "0.75.1",
   genVersion: "2.973.9",
-  userAgent: "speakeasy-sdk/typescript 0.75.0 2.973.9 10.115.0 @apideck/unify",
+  userAgent: "speakeasy-sdk/typescript 0.75.1 2.973.9 10.115.0 @apideck/unify",
 } as const;
