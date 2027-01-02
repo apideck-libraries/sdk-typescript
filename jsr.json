@@ -2,7 +2,7 @@
 
 {
   "name": "@apideck/unify",
-  "version": "0.75.2",
+  "version": "0.76.0",
   "exports": {
     ".": "./src/index.ts",
     "./node": "./src/node.ts",

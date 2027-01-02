@@ -8,6 +8,10 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 
 export type CompaniesFilter = {
   /**
+   * Comma-separated list of company IDs to filter by (e.g. `12345,67890`).
+   */
+  ids?: string | undefined;
+  /**
    * Name of the company to filter on
    */
   name?: string | undefined;
@@ -17,6 +21,7 @@ export type CompaniesFilter = {
 
 /** @internal */
 export type CompaniesFilter$Outbound = {
+  ids?: string | undefined;
   name?: string | undefined;
   updated_since?: string | undefined;
   created_since?: string | undefined;
@@ -29,6 +34,7 @@ export const CompaniesFilter$outboundSchema: z.ZodType<
   CompaniesFilter
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
+    ids: z.string().optional(),
     name: z.string().optional(),
     updatedSince: z.date().transform(v => v.toISOString()).optional(),
     createdSince: z.date().transform(v => v.toISOString()).optional(),

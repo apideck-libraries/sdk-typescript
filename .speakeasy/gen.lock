@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 7bffa198-5d29-4efa-9942-d549cc832085
 management:
-  docChecksum: 87b0b035675f134613a5fb825bbeda7c
-  docVersion: 10.115.1
+  docChecksum: e5d8e1cd3b6877079bd116b41581e832
+  docVersion: 10.119.6
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.75.2
-  configChecksum: aba397aa769c0a587b618f5a05e90321
+  releaseVersion: 0.76.0
+  configChecksum: 4e3d7119f0bd7a77f1188b36dbf44100
   repoURL: https://github.com/apideck-libraries/sdk-typescript.git
   installationURL: https://github.com/apideck-libraries/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 8cb79db2-221d-4b5f-a0eb-bcb55ccdd153
-  pristine_commit_hash: 42ae0f27e4365e5d9728edeecf146f602000519b
-  pristine_tree_hash: 00b87916761da9f9e26ee4b963967146c31535c0
+  generation_id: 99276bab-ce92-4650-ad3c-b88172f97ff0
+  pristine_commit_hash: 9f8f05338c9bd51a944f3fe4029c0ad0dcd7a98a
+  pristine_tree_hash: 1814a9c363778f8cb3bc75f3f1ecb324a1bc85ac
 features:
   typescript:
     acceptHeaders: 2.81.2
@@ -383,8 +383,8 @@ trackedFiles:
     pristine_git_object: aa4ba436c147c8a713379df12e40a46a97c278b5
   docs/models/components/balancesheetfilter.md:
     id: 00ff2904bcc1
-    last_write_checksum: sha1:de6957bf7bc1a3af89897b074ba6d6bc72f2a917
-    pristine_git_object: 58a50fec652658760bcd7693d5b24e6213d006b9
+    last_write_checksum: sha1:54ee78dbeeaf177e395ae101f6cb8955f9d64787
+    pristine_git_object: d8c3ad93226b9e430d2dfa8117c6203cffb86a4d
   docs/models/components/balancesheetfilteraccountingmethod.md:
     id: 6c9ff0b9ac10
     last_write_checksum: sha1:1f4a90f600e4c18fe3797c20cb2aebf0d0656ce0
@@ -895,8 +895,8 @@ trackedFiles:
     pristine_git_object: ee89ebb1f7692738eaa4aed878c34e2e64edb1a3
   docs/models/components/companiesfilter.md:
     id: 647b750426ef
-    last_write_checksum: sha1:cfd1ede7599c10da2d529e4c1b5d9fb6572c3dbf
-    pristine_git_object: da9b68eb1cc169e1f2589ae374fce718140acdb0
+    last_write_checksum: sha1:bc249a2b20130082d7938be0549df6f88f3806e1
+    pristine_git_object: 2c7c36e0ede6e6cb160f73da75b073ff975514a0
   docs/models/components/companiessort.md:
     id: 67469c57e8c9
     last_write_checksum: sha1:aad0f00cc1e986e9c186185ab03df5c48e9b3f89
@@ -1099,8 +1099,8 @@ trackedFiles:
     pristine_git_object: 5bba630e6b0fa39d94b80c2564d58fa083f615cc
   docs/models/components/contactsfilter.md:
     id: 532c20c78fbc
-    last_write_checksum: sha1:b2db85acf06a74f3a28c8e523f51bdc74fc0501f
-    pristine_git_object: d667f3a6a517412b94d5cce5252dffb00b74a886
+    last_write_checksum: sha1:1caabacbf0f2ad9b6fbf6d86d7d0b952febb92a3
+    pristine_git_object: 7d58d6d8b92f04555a14df23bbfeaa3931fc8384
   docs/models/components/contactssort.md:
     id: afd6c7cd7b73
     last_write_checksum: sha1:4ef75669b261835b4c4a30366950001a5bce36fe
@@ -3703,8 +3703,8 @@ trackedFiles:
     pristine_git_object: 964f19f2e5505535c4aba1881da94ced8020dbb4
   docs/models/components/opportunitiesfilter.md:
     id: ccd59903743f
-    last_write_checksum: sha1:3e67fdb454d8acf620a1a99f5bf425099520d0b0
-    pristine_git_object: e96012193df6355bd89f58e28291a59c24f4b633
+    last_write_checksum: sha1:d0ce10971dd3e759cc5746929359d3c6595e52e3
+    pristine_git_object: b0375f64056770cf490b9e2c6a5970bfeae530e4
   docs/models/components/opportunitiessort.md:
     id: dd55153eea66
     last_write_checksum: sha1:ecc0e6178a12726181eff6913724912a7d8da2c2
@@ -3907,8 +3907,8 @@ trackedFiles:
     pristine_git_object: 054344011983223955af7e61749b0c2be7c91358
   docs/models/components/profitandlossfilter.md:
     id: 47a85ebe1bfb
-    last_write_checksum: sha1:91305f187e7be3ba542cb51d71fa4efa7ec283fc
-    pristine_git_object: 09c067044ed9a86a29030ddd7f035a1c9b3cf75d
+    last_write_checksum: sha1:c1f7349c16310ee054d17127159e7627aed1dd57
+    pristine_git_object: d593bf91abbdca6762664a419b122bdc4a453194
   docs/models/components/profitandlossfilteraccountingmethod.md:
     id: d14b23ca1b8e
     last_write_checksum: sha1:583612833d61ab53cfca8c217a975ef57373151e
@@ -5139,8 +5139,8 @@ trackedFiles:
     pristine_git_object: 7134c11702163e0d1fba08b06df6682d4bcf792a
   docs/models/operations/accountingbalancesheetonerequest.md:
     id: 0182a70dc2aa
-    last_write_checksum: sha1:7281cdcf93edc59fa93f172dd31ae873cc3c9641
-    pristine_git_object: 586d7bff193b99c1036941fb9428caed35caca83
+    last_write_checksum: sha1:b839e2e36998cc9711bdc49162af1ceab8bf9ef2
+    pristine_git_object: 10b5dc024211be344dddbca8efefe160bd88ec6e
   docs/models/operations/accountingbalancesheetoneresponse.md:
     id: 7c697325838a
     last_write_checksum: sha1:2661f5bec7b57707c6321a6c30faed5e51333bd1
@@ -6699,8 +6699,8 @@ trackedFiles:
     pristine_git_object: b1db57047f18ed451d00a10faf3ef62f98f0888b
   docs/models/operations/accountingprofitandlossonerequest.md:
     id: 38a984bbbc91
-    last_write_checksum: sha1:f4f12853a94fd257316a1d70299fb7131dd0956f
-    pristine_git_object: d067f3c0821f17f2a35cdf25361ff6cd0b894a13
+    last_write_checksum: sha1:4fe79604693d03a31e2f418462c6d914b44a0c06
+    pristine_git_object: 1cb398ff952dd9eb7b63c18aca15a7eed796b194
   docs/models/operations/accountingprofitandlossoneresponse.md:
     id: e82d26b9b23f
     last_write_checksum: sha1:e5069cd3068b6adfdcbaaea9def94f1b80e18292
@@ -10263,8 +10263,8 @@ trackedFiles:
     pristine_git_object: 95fc93569b0cafb06ebc8bb35ae6bcccd6d6b4a9
   docs/sdks/validateconnection/README.md:
     id: 8755afabedd1
-    last_write_checksum: sha1:58c37c5a11e641e1781054c5107e912acdb416ee
-    pristine_git_object: a301f55c0b08df0b3cacd338e3b87de6ff3549a8
+    last_write_checksum: sha1:6645eda54c76200f2f38ab60ea14b435abc0bee0
+    pristine_git_object: ae7b947ce915cb3561553304fc94c0a5349aeb80
   docs/sdks/webhookconsumers/README.md:
     id: 8b0f685f89a9
     last_write_checksum: sha1:c96aef6fbd2305d39b79ec6cf510a6d29432e66a
@@ -10299,12 +10299,12 @@ trackedFiles:
     pristine_git_object: 3437dbb549ac891d15af546c72c9d3e8bf45dcde
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:9b85b89a5fba19ed426389c761ea9a4ab0a929e1
-    pristine_git_object: 7f19704814db479ec7e54c34491fe1ea24166c1a
+    last_write_checksum: sha1:97518e94166fb6ea05bf9f71ab97d8f488e17011
+    pristine_git_object: 97d3cf073546c007bd818553a56a33df5e117ff1
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:4b138e54c9dac3d4a6b06dd790e4cc3a5df87dbc
-    pristine_git_object: a17ce7fc03f9847407fd3b0d9564a9a6f879b9b4
+    last_write_checksum: sha1:23d9cd4ada2a423de0e8858be963f0a342c7af54
+    pristine_git_object: 4b18324a3c23327b9713a1f1460d59c2fa7384c7
   src/__tests__/activities.test.ts:
     id: 65fa859b8f59
     last_write_checksum: sha1:04e5b12f71d6a6aa39dfa26efc143e269e7ef469
@@ -12111,8 +12111,8 @@ trackedFiles:
     pristine_git_object: a5b08609f70cc50d3f91dd39c15e131ba3c1305a
   src/__tests__/mockserver/internal/sdk/models/components/balancesheetfilter.go:
     id: e534932c45e3
-    last_write_checksum: sha1:f7ee24796c749bcfe35ea192ca5bfee04da99d87
-    pristine_git_object: 54f34ccb206e5cc3b311cc51d6357e1b196dcf32
+    last_write_checksum: sha1:00e0c1cc81a0cccb0a9deb452ab84ffbc25bdeeb
+    pristine_git_object: c304f55d3267218f2476c090fc0d64472da357e6
   src/__tests__/mockserver/internal/sdk/models/components/bankaccount.go:
     id: 48b9fa930041
     last_write_checksum: sha1:9ddd190df37f821363d91f175a896c0e83bcc363
@@ -12363,8 +12363,8 @@ trackedFiles:
     pristine_git_object: 0a65d86ec697112d3853366f114061c699226c92
   src/__tests__/mockserver/internal/sdk/models/components/companiesfilter.go:
     id: b29a35ebf2f7
-    last_write_checksum: sha1:ac4667a36e2c557f244fba383cd24ce0833ae9b3
-    pristine_git_object: 2fc6d95ef9a780eca71d46461dacd0f76c69ffbb
+    last_write_checksum: sha1:69de08caad05b1056074296e9e79f539b78c954f
+    pristine_git_object: 19bd08d127a47a13909ee8fc6f64d9b816fda8da
   src/__tests__/mockserver/internal/sdk/models/components/companiessort.go:
     id: 17619d56e7d9
     last_write_checksum: sha1:e764b7f33bf61ad522665d9e84f87ac3a46b3707
@@ -12487,8 +12487,8 @@ trackedFiles:
     pristine_git_object: 952c9cb7945f1556f632ee784ea0d0bb9e4fe3bb
   src/__tests__/mockserver/internal/sdk/models/components/contactsfilter.go:
     id: c850d6d921cb
-    last_write_checksum: sha1:d5f343b7ee71509dfa59cbdde6bf4067c2cd9ab6
-    pristine_git_object: 35f00fcd17e6ff544db44e2a703d274c545872da
+    last_write_checksum: sha1:584d37e6938feaf4fd9b9c064f31bafec672608b
+    pristine_git_object: 57378062fb37bb355713fdec91488e29b6d457a9
   src/__tests__/mockserver/internal/sdk/models/components/contactssort.go:
     id: bbe473e47259
     last_write_checksum: sha1:adf2a89788d26bc8c43323f4cb48836612af5093
@@ -14367,8 +14367,8 @@ trackedFiles:
     pristine_git_object: 68f928b04e2448819f3ac5a4125ecc07336124de
   src/__tests__/mockserver/internal/sdk/models/components/opportunitiesfilter.go:
     id: 069e0ac5130f
-    last_write_checksum: sha1:6359dac45a0d3726dd3a5dbc028eabc9b08fbfae
-    pristine_git_object: e15bee2ab45b868fea8dddfebb8057b626bfa4b9
+    last_write_checksum: sha1:7b05ad028b7c983afe2ed187fe71b77d565e65f4
+    pristine_git_object: 891e2f679d1059f2be2c04b568dd2269a21331ee
   src/__tests__/mockserver/internal/sdk/models/components/opportunitiessort.go:
     id: 10ee96ad0071
     last_write_checksum: sha1:abffc705f4210586db4c8598f5e03efd7d2e066f
@@ -14487,8 +14487,8 @@ trackedFiles:
     pristine_git_object: a6956759d9358cf35357c30474485e2d9a746e95
   src/__tests__/mockserver/internal/sdk/models/components/profitandlossfilter.go:
     id: 62fa214f5cd6
-    last_write_checksum: sha1:47f6aee32e7128b3099015aa38df72557dab614b
-    pristine_git_object: 2b55ef7e7879c1f46a6a2c3cd1bbd8d64948cb29
+    last_write_checksum: sha1:ce48a00879813b58454600b7db6ea0c19f8c38aa
+    pristine_git_object: b0be5903a16739795140fadac68bd0296f7e89ad
   src/__tests__/mockserver/internal/sdk/models/components/profitandlossindicator.go:
     id: 55acbfcb6244
     last_write_checksum: sha1:800bb6169591efc4afeb21da63a94f33c79ff30f
@@ -18455,8 +18455,8 @@ trackedFiles:
     pristine_git_object: ee883520353e624b431efca8b8343a8963252661
   src/funcs/vaultValidateConnectionState.ts:
     id: 3adb9c216a59
-    last_write_checksum: sha1:b781dc1a30798fa6cb4db6d59362a75c13bdfe64
-    pristine_git_object: be910417a8dcf558a667d5bad8501d4c166d7b45
+    last_write_checksum: sha1:daad44a9c2b440fa8b1e25068c5c0113e8f75319
+    pristine_git_object: 3ec7cdb9c27796e045bd3e087d85247eef5e58bb
   src/funcs/webhookEventLogsList.ts:
     id: 46fe947e357f
     last_write_checksum: sha1:89026164a3e335cd442988b7cee24cfcc01addcd
@@ -18519,8 +18519,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:b31e3757641658ead1207a473fc6561ea2c86efc
-    pristine_git_object: 51ccab35415aab644c37c94bbb85850550754d99
+    last_write_checksum: sha1:995a5f20b5c3e231586692d19bb1ae5b87cd5221
+    pristine_git_object: 922c3c9776a0deb2e69ef4604dd9b5e1bc24c447
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -18719,8 +18719,8 @@ trackedFiles:
     pristine_git_object: f0ea513b1d2c680ac73502f35856243349729da3
   src/models/components/balancesheetfilter.ts:
     id: 9d655df34510
-    last_write_checksum: sha1:b9168ea9d8a55292bebecd5ac463a70bbe0b5904
-    pristine_git_object: b7c2ef5a2ebb7adb5677793fcd4337cba71666fb
+    last_write_checksum: sha1:ce35501b55de5c751f6cde9ed599daa7ad48cfb1
+    pristine_git_object: b5f45fd805950308bcc1a0459afb453078760153
   src/models/components/bankaccount.ts:
     id: 245e5ca86e8c
     last_write_checksum: sha1:2a7f38f5a829471f5ae1d778ef623a90645258a8
@@ -18971,8 +18971,8 @@ trackedFiles:
     pristine_git_object: e23fea0aaa919a156b43550b6691b2268a1dfcd6
   src/models/components/companiesfilter.ts:
     id: a36d66c6c981
-    last_write_checksum: sha1:4283203469ebc1c5723909c1f0c55874e24284b1
-    pristine_git_object: 2fb34630d897863348a1cce969b397ae291928a8
+    last_write_checksum: sha1:aecc0114b70199edc268c2382c9050e5a9bdf867
+    pristine_git_object: a9b5f70e0c5d6c5ffe3967081b766aabd27c0052
   src/models/components/companiessort.ts:
     id: 11a56b558134
     last_write_checksum: sha1:9527dff4c8a190994ff54413275d0e061ffc16d5
@@ -19091,8 +19091,8 @@ trackedFiles:
     pristine_git_object: 54e7624b1d402e254bd13f4f621b3573b214b2d6
   src/models/components/contactsfilter.ts:
     id: 12fc4e1121e8
-    last_write_checksum: sha1:d64b198cdad8b9ee3dd6d2b65bb66af9808629ad
-    pristine_git_object: cd56d62c3e2836106452436cbf8712442dc38a37
+    last_write_checksum: sha1:17a695631b89632c1dfdf66b8c584603db16b719
+    pristine_git_object: 3f405eae9b09f25b26c2c4187feeb5d60ed1aa27
   src/models/components/contactssort.ts:
     id: 61bdd4cbf810
     last_write_checksum: sha1:ab41d14ea8fabdf79ce7e4ddf83c58ff850a6ef5
@@ -20967,8 +20967,8 @@ trackedFiles:
     pristine_git_object: 068c69b44dbb839dd55cd70a31f6bdbd77ab6290
   src/models/components/opportunitiesfilter.ts:
     id: 087fc0fdf88f
-    last_write_checksum: sha1:1c4920c28d57ccb92f1d42c1cba78b75459ba378
-    pristine_git_object: 479ea5a754a46a217678746f5be286ccfbda3df6
+    last_write_checksum: sha1:f8ec269fc667c7258d8838f0a549a1f64c628af0
+    pristine_git_object: 88b7fd48033f6a1d914a47936562e169e1caf8fd
   src/models/components/opportunitiessort.ts:
     id: 0d1fdeeee514
     last_write_checksum: sha1:fe3ff2194385363eea6b78e2bf3a33ef87cddb28
@@ -21087,8 +21087,8 @@ trackedFiles:
     pristine_git_object: 40876dce230d93d5aa8e4d7e2b3c4754622e4ca3
   src/models/components/profitandlossfilter.ts:
     id: 0980d1f6b5e3
-    last_write_checksum: sha1:c2dc2b4baee42c7554ca69798551ae208ea1b257
-    pristine_git_object: 3eea6cdc152aefb55ef3efb3925d71cd6fcb7652
+    last_write_checksum: sha1:7968bf6ca7fab1d2d09e0ab97db8619c173d3bfc
+    pristine_git_object: 550c74926529d81eb4887101de6f04118000b12f
   src/models/components/profitandlossindicator.ts:
     id: 06ec970f7ed3
     last_write_checksum: sha1:ed5be449968653f5631d502dc249a2e4af16ba01
@@ -24247,12 +24247,12 @@ trackedFiles:
     pristine_git_object: 6a5bcfdcf282f0f0e0978d8d3824724910c19f8e
   src/sdk/validateconnection.lazy.ts:
     id: 40a06f65dc8a
-    last_write_checksum: sha1:2fe1887452abca800f999d8c88fba07437b0a515
-    pristine_git_object: da8a01140f7b27953ffc40ae3761e33e42009300
+    last_write_checksum: sha1:fca88ea373cd9a16b4883cae2430fccc94995a60
+    pristine_git_object: aa3b0e76f443744386d288e3922855a95ce44178
   src/sdk/validateconnection.ts:
     id: e8d51ef8e795
-    last_write_checksum: sha1:908d78fc1eb0e07390abdb8d936691e2b7af92c3
-    pristine_git_object: 8b189c6cf8654c0e9863f2b5f0bf166420a9bb3c
+    last_write_checksum: sha1:06f5bb1db3f6b76f30fa8731d432911ff6ad80a6
+    pristine_git_object: 40b1f16a390b0bfb00d96ac831aa886d894231ca
   src/sdk/vault.lazy.ts:
     id: 25d15a02d35d
     last_write_checksum: sha1:7028598bec2e2747515b81d348a822b5446caa73
@@ -26964,7 +26964,7 @@ examples:
       parameters:
         query:
           pass_through: {"search": "San Francisco"}
-          filter: {"start_date": "2021-01-01", "end_date": "2021-12-31", "period_count": 3, "period_type": "month", "location_id": "123", "accounting_method": "accrual"}
+          filter: {"start_date": "2021-01-01", "end_date": "2021-12-31", "period_count": 3, "period_type": "month", "location_id": "123", "department_id": "123", "accounting_method": "accrual"}
           raw: false
         header:
           x-apideck-consumer-id: "test-consumer"
@@ -27019,7 +27019,7 @@ examples:
       parameters:
         query:
           raw: false
-          filter: {"customer_id": "123abc", "start_date": "2021-01-01", "end_date": "2021-12-31", "location_id": "123", "accounting_method": "accrual"}
+          filter: {"customer_id": "123abc", "start_date": "2021-01-01", "end_date": "2021-12-31", "location_id": "123", "department_id": "123", "accounting_method": "accrual"}
           pass_through: {"search": "San Francisco"}
           fields: "id,updated_at"
         header:
@@ -43495,6 +43495,7 @@ generatedTests:
   ats.jobsAdd: "2026-03-11T13:14:11Z"
   ats.jobsUpdate: "2026-03-11T13:14:11Z"
   ats.jobsDelete: "2026-03-11T13:14:11Z"
+releaseNotes: "## Typescript SDK Changes:\n* `apideck.accounting.balanceSheet.get()`: \n  *  `request.filter` **Changed**\n* `apideck.accounting.profitAndLoss.get()`: \n  *  `request.filter` **Changed**\n* `apideck.crm.companies.list()`: \n  *  `request.filter` **Changed**\n* `apideck.crm.contacts.list()`: \n  *  `request.filter` **Changed**\n* `apideck.crm.contacts.get()`: \n  *  `request.filter` **Changed**\n* `apideck.crm.opportunities.list()`: \n  *  `request.filter` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - .npmignore

@@ -8,6 +8,8 @@ import (
 )
 
 type OpportunitiesFilter struct {
+	// Comma-separated list of opportunity IDs to filter by (e.g. `12345,67890`).
+	Ids *string `queryParam:"name=ids"`
 	// Title of the opportunity to filter on
 	Title *string `queryParam:"name=title"`
 	// Status to filter on
@@ -36,6 +38,13 @@ func (o *OpportunitiesFilter) UnmarshalJSON(data []byte) error {
 		return err
 	}
 	return nil
+}
+
+func (o *OpportunitiesFilter) GetIds() *string {
+	if o == nil {
+		return nil
+	}
+	return o.Ids
 }
 
 func (o *OpportunitiesFilter) GetTitle() *string {

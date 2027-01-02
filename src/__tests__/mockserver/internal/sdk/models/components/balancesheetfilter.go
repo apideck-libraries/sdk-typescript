@@ -40,6 +40,8 @@ type BalanceSheetFilter struct {
 	PeriodType *BalanceSheetFilterPeriodType `queryParam:"name=period_type"`
 	// The ID of the location to include in the resource.
 	LocationID *string `queryParam:"name=location_id"`
+	// The ID of the department to include in the resource.
+	DepartmentID *string `queryParam:"name=department_id"`
 	// The accounting method used for the report: cash or accrual.
 	AccountingMethod *BalanceSheetFilterAccountingMethod `queryParam:"name=accounting_method"`
 }
@@ -77,6 +79,13 @@ func (o *BalanceSheetFilter) GetLocationID() *string {
 		return nil
 	}
 	return o.LocationID
+}
+
+func (o *BalanceSheetFilter) GetDepartmentID() *string {
+	if o == nil {
+		return nil
+	}
+	return o.DepartmentID
 }
 
 func (o *BalanceSheetFilter) GetAccountingMethod() *BalanceSheetFilterAccountingMethod {

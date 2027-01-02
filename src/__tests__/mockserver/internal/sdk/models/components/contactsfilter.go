@@ -8,6 +8,8 @@ import (
 )
 
 type ContactsFilter struct {
+	// Comma-separated list of contact IDs to filter by (e.g. `12345,67890`).
+	Ids *string `queryParam:"name=ids"`
 	// Name of the contact to filter on
 	Name *string `queryParam:"name=name"`
 	// First name of the contact to filter on
@@ -35,6 +37,13 @@ func (c *ContactsFilter) UnmarshalJSON(data []byte) error {
 		return err
 	}
 	return nil
+}
+
+func (o *ContactsFilter) GetIds() *string {
+	if o == nil {
+		return nil
+	}
+	return o.Ids
 }
 
 func (o *ContactsFilter) GetName() *string {
