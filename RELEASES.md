@@ -1639,3 +1639,13 @@ Based on:
 - [typescript v0.75.2] .
 ### Releases
 - [NPM v0.75.2] https://www.npmjs.com/package/@apideck/unify/v/0.75.2 - .
+
+## 2027-01-02 00:02:32
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.8 (2.973.9) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v0.76.0] .
+### Releases
+- [NPM v0.76.0] https://www.npmjs.com/package/@apideck/unify/v/0.76.0 - .

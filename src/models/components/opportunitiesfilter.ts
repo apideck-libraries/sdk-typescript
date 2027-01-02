@@ -8,6 +8,10 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 
 export type OpportunitiesFilter = {
   /**
+   * Comma-separated list of opportunity IDs to filter by (e.g. `12345,67890`).
+   */
+  ids?: string | undefined;
+  /**
    * Title of the opportunity to filter on
    */
   title?: string | undefined;
@@ -44,6 +48,7 @@ export type OpportunitiesFilter = {
 
 /** @internal */
 export type OpportunitiesFilter$Outbound = {
+  ids?: string | undefined;
   title?: string | undefined;
   status?: string | undefined;
   status_id?: string | undefined;
@@ -62,6 +67,7 @@ export const OpportunitiesFilter$outboundSchema: z.ZodType<
   OpportunitiesFilter
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
+    ids: z.string().optional(),
     title: z.string().optional(),
     status: z.string().optional(),
     statusId: z.string().optional(),

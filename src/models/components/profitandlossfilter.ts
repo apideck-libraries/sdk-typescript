@@ -40,6 +40,10 @@ export type ProfitAndLossFilter = {
    */
   locationId?: string | undefined;
   /**
+   * Filter by department id
+   */
+  departmentId?: string | undefined;
+  /**
    * The accounting method used for the report: cash or accrual.
    */
   accountingMethod?: ProfitAndLossFilterAccountingMethod | undefined;
@@ -60,6 +64,7 @@ export type ProfitAndLossFilter$Outbound = {
   start_date?: string | undefined;
   end_date?: string | undefined;
   location_id?: string | undefined;
+  department_id?: string | undefined;
   accounting_method?: string | undefined;
 };
 
@@ -74,6 +79,7 @@ export const ProfitAndLossFilter$outboundSchema: z.ZodType<
     startDate: z.string().optional(),
     endDate: z.string().optional(),
     locationId: z.string().optional(),
+    departmentId: z.string().optional(),
     accountingMethod: ProfitAndLossFilterAccountingMethod$outboundSchema
       .optional(),
   }).transform((v) => {
@@ -82,6 +88,7 @@ export const ProfitAndLossFilter$outboundSchema: z.ZodType<
       startDate: "start_date",
       endDate: "end_date",
       locationId: "location_id",
+      departmentId: "department_id",
       accountingMethod: "accounting_method",
     });
   })

@@ -59,6 +59,10 @@ export type BalanceSheetFilter = {
    */
   locationId?: string | undefined;
   /**
+   * The ID of the department to include in the resource.
+   */
+  departmentId?: string | undefined;
+  /**
    * The accounting method used for the report: cash or accrual.
    */
   accountingMethod?: BalanceSheetFilterAccountingMethod | undefined;
@@ -87,6 +91,7 @@ export type BalanceSheetFilter$Outbound = {
   period_count?: number | undefined;
   period_type?: string | undefined;
   location_id?: string | undefined;
+  department_id?: string | undefined;
   accounting_method?: string | undefined;
 };
 
@@ -102,6 +107,7 @@ export const BalanceSheetFilter$outboundSchema: z.ZodType<
     periodCount: z.number().int().optional(),
     periodType: PeriodType$outboundSchema.optional(),
     locationId: z.string().optional(),
+    departmentId: z.string().optional(),
     accountingMethod: BalanceSheetFilterAccountingMethod$outboundSchema
       .optional(),
   }).transform((v) => {
@@ -111,6 +117,7 @@ export const BalanceSheetFilter$outboundSchema: z.ZodType<
       periodCount: "period_count",
       periodType: "period_type",
       locationId: "location_id",
+      departmentId: "department_id",
       accountingMethod: "accounting_method",
     });
   })

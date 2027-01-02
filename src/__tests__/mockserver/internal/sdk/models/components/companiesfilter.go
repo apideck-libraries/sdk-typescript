@@ -8,6 +8,8 @@ import (
 )
 
 type CompaniesFilter struct {
+	// Comma-separated list of company IDs to filter by (e.g. `12345,67890`).
+	Ids *string `queryParam:"name=ids"`
 	// Name of the company to filter on
 	Name         *string    `queryParam:"name=name"`
 	UpdatedSince *time.Time `queryParam:"name=updated_since"`
@@ -23,6 +25,13 @@ func (c *CompaniesFilter) UnmarshalJSON(data []byte) error {
 		return err
 	}
 	return nil
+}
+
+func (o *CompaniesFilter) GetIds() *string {
+	if o == nil {
+		return nil
+	}
+	return o.Ids
 }
 
 func (o *CompaniesFilter) GetName() *string {

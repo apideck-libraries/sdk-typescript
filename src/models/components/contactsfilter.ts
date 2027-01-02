@@ -8,6 +8,10 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 
 export type ContactsFilter = {
   /**
+   * Comma-separated list of contact IDs to filter by (e.g. `12345,67890`).
+   */
+  ids?: string | undefined;
+  /**
    * Name of the contact to filter on
    */
   name?: string | undefined;
@@ -41,6 +45,7 @@ export type ContactsFilter = {
 
 /** @internal */
 export type ContactsFilter$Outbound = {
+  ids?: string | undefined;
   name?: string | undefined;
   first_name?: string | undefined;
   last_name?: string | undefined;
@@ -59,6 +64,7 @@ export const ContactsFilter$outboundSchema: z.ZodType<
   ContactsFilter
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
+    ids: z.string().optional(),
     name: z.string().optional(),
     firstName: z.string().optional(),
     lastName: z.string().optional(),
